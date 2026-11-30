@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:52",
+ "updated": "2026-11-30 19:59",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -125,114 +125,114 @@
    "tabulka": [
     {
      "poz": 1,
-     "tym": "FC Vysočina Jihlava 16 10 2 4 31 16 15 32",
-     "z": 16102431161532,
-     "skore": "31161532:161532",
+     "tym": "FC Vysočina Jihlava",
+     "z": 16,
+     "skore": "31:16",
      "b": 32
     },
     {
      "poz": 2,
-     "tym": "MFK Karviná 15 10 1 4 32 19 13 31",
-     "z": 15101432191331,
-     "skore": "32191331:191331",
+     "tym": "MFK Karviná",
+     "z": 15,
+     "skore": "32:19",
      "b": 31
     },
     {
      "poz": 3,
-     "tym": "FK Dukla Praha 16 9 3 4 26 21 5 30",
-     "z": 169342621530,
-     "skore": "2621530:21530",
+     "tym": "FK Dukla Praha",
+     "z": 16,
+     "skore": "26:21",
      "b": 30
     },
     {
      "poz": 4,
-     "tym": "Fotbal Příbram 15 6 6 3 26 21 5 24",
-     "z": 156632621524,
-     "skore": "2621524:21524",
+     "tym": "Fotbal Příbram",
+     "z": 15,
+     "skore": "26:21",
      "b": 24
     },
     {
      "poz": 5,
-     "tym": "FC SILON Táborsko 16 5 7 4 21 21 0 22",
-     "z": 165742121022,
-     "skore": "2121022:21022",
+     "tym": "FC SILON Táborsko",
+     "z": 16,
+     "skore": "21:21",
      "b": 22
     },
     {
      "poz": 6,
-     "tym": "FC Sellier & Bellot Vlašim 15 6 3 6 23 18 5 21",
-     "z": 156362318521,
-     "skore": "2318521:18521",
+     "tym": "FC Sellier & Bellot Vlašim",
+     "z": 15,
+     "skore": "23:18",
      "b": 21
     },
     {
      "poz": 7,
-     "tym": "FK Arsenal Česká Lípa 16 5 6 5 23 26 -3 21",
-     "z": 165652326321,
-     "skore": "2326321:26321",
+     "tym": "FK Arsenal Česká Lípa",
+     "z": 16,
+     "skore": "23:26",
      "b": 21
     },
     {
      "poz": 8,
-     "tym": "FK Viktoria Žižkov 16 6 3 7 16 23 -7 21",
-     "z": 166371623721,
-     "skore": "1623721:23721",
+     "tym": "FK Viktoria Žižkov",
+     "z": 16,
+     "skore": "16:23",
      "b": 21
     },
     {
      "poz": 9,
-     "tym": "FK VIAGEM Ústí nad Labem 15 5 5 5 20 20 0 20",
-     "z": 155552020020,
-     "skore": "2020020:20020",
+     "tym": "FK VIAGEM Ústí nad Labem",
+     "z": 15,
+     "skore": "20:20",
      "b": 20
     },
     {
      "poz": 10,
-     "tym": "FC Baník Ostrava B 15 5 3 7 25 23 2 18",
-     "z": 155372523218,
-     "skore": "2523218:23218",
+     "tym": "FC Baník Ostrava B",
+     "z": 15,
+     "skore": "25:23",
      "b": 18
     },
     {
      "poz": 11,
-     "tym": "SK Slavia Praha B 16 4 6 6 30 29 1 18",
-     "z": 164663029118,
-     "skore": "3029118:29118",
+     "tym": "SK Slavia Praha B",
+     "z": 16,
+     "skore": "30:29",
      "b": 18
     },
     {
      "poz": 12,
-     "tym": "Slezský FC Opava 15 4 6 5 20 23 -3 18",
-     "z": 154652023318,
-     "skore": "2023318:23318",
+     "tym": "Slezský FC Opava",
+     "z": 15,
+     "skore": "20:23",
      "b": 18
     },
     {
      "poz": 13,
-     "tym": "SK Kladno 15 4 5 6 21 24 -3 17",
-     "z": 154562124317,
-     "skore": "2124317:24317",
+     "tym": "SK Kladno",
+     "z": 15,
+     "skore": "21:24",
      "b": 17
     },
     {
      "poz": 14,
-     "tym": "1.SK Prostějov 16 3 8 5 19 23 -4 17",
-     "z": 163851923417,
-     "skore": "1923417:23417",
+     "tym": "1.SK Prostějov",
+     "z": 16,
+     "skore": "19:23",
      "b": 17
     },
     {
      "poz": 15,
-     "tym": "FK Třinec 16 3 5 8 17 30 -13 14",
-     "z": 1635817301314,
-     "skore": "17301314:301314",
+     "tym": "FK Třinec",
+     "z": 16,
+     "skore": "17:30",
      "b": 14
     },
     {
      "poz": 16,
-     "tym": "SK Hanácká Slavia Kroměříž 15 3 3 9 15 28 -13 12",
-     "z": 1533915281312,
-     "skore": "15281312:281312",
+     "tym": "SK Hanácká Slavia Kroměříž",
+     "z": 15,
+     "skore": "15:28",
      "b": 12
     }
    ],
