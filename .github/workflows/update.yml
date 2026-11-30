@@ -1,4 +1,4 @@
-ame: Aktualizace dat lig
+name: Aktualizace dat lig
 on:
   schedule:
     - cron: "10 5,9,13,17,20 * * *"
