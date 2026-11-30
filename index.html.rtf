@@ -1,0 +1,115 @@
+{\rtf1\ansi\ansicpg1250\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red224\green232\blue240;\red211\green214\blue220;\red204\green198\blue188;
+\red104\green177\blue255;\red111\green230\blue116;\red252\green99\blue95;\red253\green149\blue70;\red150\green204\blue255;
+\red198\green146\blue255;\red91\green165\blue255;}
+{\*\expandedcolortbl;;\cssrgb\c90196\c92941\c95294;\cssrgb\c85882\c87059\c89020\c3137;\cssrgb\c83922\c81569\c78431;
+\cssrgb\c47451\c75294\c100000;\cssrgb\c49412\c90588\c52941;\cssrgb\c100000\c48235\c44706;\cssrgb\c100000\c65098\c34118;\cssrgb\c64706\c83922\c100000;
+\cssrgb\c82353\c65882\c100000;\cssrgb\c42353\c71373\c100000;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+<!DOCTYPE html>\cf4 \
+<html \cf5 lang\cf4 ="cs">\
+<head>\
+<meta \cf5 charset\cf4 ="utf-8">\
+<meta \cf5 name\cf4 ="viewport" \cf5 content\cf4 ="width=device-width, initial-scale=1">\
+<meta \cf5 name\cf4 ="apple-mobile-web-app-capable" \cf5 content\cf4 ="yes">\
+<title>N\'e1st\uc0\u283 nka</title>\
+<style>\
+\pard\pardeftab720\partightenfactor0
+\cf6 *\cf4 \{box-sizing:border-box\}\
+\cf6 body\cf4 \{margin:0;background:#0b1d33;color:#fff;font-family:-apple-system,Helvetica,Arial,sans-serif;overflow:hidden\}\
+\cf6 #top\cf4 \{display:flex;justify-content:space-between;align-items:center;padding:20px 30px;font-size:34px;background:#08162a\}\
+\cf6 #clock\cf4 \{font-weight:bold;font-size:44px\}\
+\cf6 #stage\cf4 \{position:absolute;top:90px;bottom:60px;left:0;right:0;padding:30px\}\
+\cf6 .slide\cf4 \{display:none;height:100%\}\
+\cf6 .slide.on\cf4 \{display:block\}\
+\cf6 h1\cf4 \{margin:0 0 20px;font-size:48px;color:#ffd24d\}\
+\cf6 table\cf4 \{width:100%;border-collapse:collapse;font-size:32px\}\
+\cf6 td,th\cf4 \{padding:12px 14px;border-bottom:1px solid #2b4466;text-align:left\}\
+\cf6 th\cf4 \{color:#9ec3ee;font-size:26px\}\
+\cf6 tr.hl td\cf4 \{background:#1d4b7a;font-weight:bold\}\
+\cf6 .big\cf4 \{font-size:100px;font-weight:bold\}\
+\cf6 .row\cf4 \{display:flex;flex-wrap:wrap\}\
+\cf6 .card\cf4 \{background:#12294a;border-radius:18px;padding:20px 26px;margin:0 16px 16px 0;min-width:170px;text-align:center;font-size:30px\}\
+\cf6 .card .ic\cf4 \{font-size:64px\}\
+\cf6 #dots\cf4 \{position:absolute;bottom:18px;left:0;right:0;text-align:center\}\
+\cf6 .dot\cf4 \{display:inline-block;width:18px;height:18px;border-radius:9px;background:#33507a;margin:0 8px\}\
+\cf6 .dot.on\cf4 \{background:#ffd24d\}\
+\cf6 .small\cf4 \{font-size:24px;color:#9ec3ee\}\
+</style>\
+</head>\
+<body>\
+<div \cf5 id\cf4 ="top"><div \cf5 id\cf4 ="date"></div><div \cf5 id\cf4 ="clock"></div></div>\
+<div \cf5 id\cf4 ="stage">\
+<div \cf5 class\cf4 ="slide" \cf5 id\cf4 ="s-weather"><h1>Po\uc0\u269 as\'ed \'96 \u268 esk\'e1 L\'edpa</h1><div \cf5 id\cf4 ="wnow">Na\uc0\u269 \'edt\'e1m\'85</div><div \cf5 class\cf4 ="row" \cf5 id\cf4 ="wdays"></div><div \cf5 class\cf4 ="small" \cf5 id\cf4 ="wnote"></div></div>\
+<div \cf5 class\cf4 ="slide" \cf5 id\cf4 ="s-school"><h1>Rozvrh \'96 \'9akola</h1><table \cf5 id\cf4 ="tschool"></table></div>\
+<div \cf5 class\cf4 ="slide" \cf5 id\cf4 ="s-train"><h1>Fotbal \'96 tr\'e9ninky a z\'e1pasy</h1><table \cf5 id\cf4 ="ttrain"></table><p></p><table \cf5 id\cf4 ="tmatch"></table></div>\
+<div \cf5 class\cf4 ="slide" \cf5 id\cf4 ="s-info"><h1>Fotbal \'96 tabulka a v\'fdsledky</h1><table \cf5 id\cf4 ="ttable"></table><p \cf5 class\cf4 ="small" \cf5 id\cf4 ="tupd"></p></div>\
+</div>\
+<div \cf5 id\cf4 ="dots"></div>\
+<script>\
+\pard\pardeftab720\partightenfactor0
+\cf7 var\cf4  CONFIG = \{lat:\cf8 50.6855\cf4 , lon:\cf8 14.5375\cf4 , secondsPerSlide:\cf8 15\cf4 \};\
+\cf7 var\cf4  SCHOOL = [\
+ \{day:\cf8 1\cf4 ,name:\cf9 "Pond\uc0\u283 l\'ed"\cf4 ,lessons:[\cf9 "\uc0\u268 e\'9atina"\cf4 ,\cf9 "Matematika"\cf4 ,\cf9 "Angli\uc0\u269 tina"\cf4 ,\cf9 "P\uc0\u345 \'edrodov\u283 da"\cf4 ,\cf9 "T\uc0\u283 locvik"\cf4 ]\},\
+ \{day:\cf8 2\cf4 ,name:\cf9 "\'dater\'fd"\cf4 ,lessons:[\cf9 "Matematika"\cf4 ,\cf9 "\uc0\u268 e\'9atina"\cf4 ,\cf9 "Vlastiv\uc0\u283 da"\cf4 ,\cf9 "Hudebka"\cf4 ]\},\
+ \{day:\cf8 3\cf4 ,name:\cf9 "St\uc0\u345 eda"\cf4 ,lessons:[\cf9 "\uc0\u268 e\'9atina"\cf4 ,\cf9 "Matematika"\cf4 ,\cf9 "Angli\uc0\u269 tina"\cf4 ,\cf9 "V\'fdtvarka"\cf4 ]\},\
+ \{day:\cf8 4\cf4 ,name:\cf9 "\uc0\u268 tvrtek"\cf4 ,lessons:[\cf9 "Matematika"\cf4 ,\cf9 "P\uc0\u345 \'edrodov\u283 da"\cf4 ,\cf9 "\uc0\u268 e\'9atina"\cf4 ,\cf9 "T\uc0\u283 locvik"\cf4 ]\},\
+ \{day:\cf8 5\cf4 ,name:\cf9 "P\'e1tek"\cf4 ,lessons:[\cf9 "\uc0\u268 e\'9atina"\cf4 ,\cf9 "Angli\uc0\u269 tina"\cf4 ,\cf9 "Matematika"\cf4 ]\}\
+];\
+\cf7 var\cf4  TRAININGS = [\{day:\cf9 "\'dater\'fd"\cf4 ,time:\cf9 "16:30"\cf4 ,place:\cf9 "H\uc0\u345 i\'9at\u283 "\cf4 \},\{day:\cf9 "\uc0\u268 tvrtek"\cf4 ,time:\cf9 "16:30"\cf4 ,place:\cf9 "H\uc0\u345 i\'9at\u283 "\cf4 \}];\
+\cf7 var\cf4  MATCHES = [\
+ \{date:\cf9 "6. 12."\cf4 ,time:\cf9 "09:00"\cf4 ,opp:\cf9 "FK Soupe\uc0\u345  A"\cf4 ,where:\cf9 "venku"\cf4 ,result:\cf9 ""\cf4 \},\
+ \{date:\cf9 "29. 11."\cf4 ,time:\cf9 "09:00"\cf4 ,opp:\cf9 "TJ Soupe\uc0\u345  B"\cf4 ,where:\cf9 "doma"\cf4 ,result:\cf9 "3:1"\cf4 \}\
+];\
+\cf7 var\cf4  TABLE = [\
+ \{team:\cf9 "N\'e1\'9a t\'fdm"\cf4 ,p:\cf8 10\cf4 ,w:\cf8 7\cf4 ,d:\cf8 2\cf4 ,l:\cf8 1\cf4 ,score:\cf9 "35:12"\cf4 ,pts:\cf8 23\cf4 ,me:true\},\
+ \{team:\cf9 "FK Soupe\uc0\u345  A"\cf4 ,p:\cf8 10\cf4 ,w:\cf8 6\cf4 ,d:\cf8 2\cf4 ,l:\cf8 2\cf4 ,score:\cf9 "28:15"\cf4 ,pts:\cf8 20\cf4 \},\
+ \{team:\cf9 "TJ Soupe\uc0\u345  B"\cf4 ,p:\cf8 10\cf4 ,w:\cf8 4\cf4 ,d:\cf8 3\cf4 ,l:\cf8 3\cf4 ,score:\cf9 "20:18"\cf4 ,pts:\cf8 15\cf4 \}\
+];\
+\cf7 var\cf4  TABLE_UPDATED = \cf9 "naposledy upraveno ru\uc0\u269 n\u283 "\cf4 ;\
+\cf7 var\cf4  slides=[\cf9 "s-weather"\cf4 ,\cf9 "s-school"\cf4 ,\cf9 "s-train"\cf4 ,\cf9 "s-info"\cf4 ];\cf7 var\cf4  cur=\cf8 0\cf4 ,timer=\cf7 null\cf4 ;\
+\cf7 function\cf4  \cf10 pad\cf4 (n)\{\cf7 return\cf4  n<\cf8 10\cf4 ?\cf9 "0"\cf4 +n:\cf9 ""\cf4 +n;\}\
+\cf7 function\cf4  \cf10 tick\cf4 ()\{\cf7 var\cf4  d=\cf7 new\cf4  \cf11 Date\cf4 ();\cf7 var\cf4  dn=[\cf9 "ned\uc0\u283 le"\cf4 ,\cf9 "pond\uc0\u283 l\'ed"\cf4 ,\cf9 "\'fater\'fd"\cf4 ,\cf9 "st\uc0\u345 eda"\cf4 ,\cf9 "\uc0\u269 tvrtek"\cf4 ,\cf9 "p\'e1tek"\cf4 ,\cf9 "sobota"\cf4 ];\
+ document.\cf10 getElementById\cf4 (\cf9 "clock"\cf4 ).innerHTML=\cf10 pad\cf4 (d.\cf10 getHours\cf4 ())+\cf9 ":"\cf4 +\cf10 pad\cf4 (d.\cf10 getMinutes\cf4 ());\
+ document.\cf10 getElementById\cf4 (\cf9 "date"\cf4 ).innerHTML=dn[d.\cf10 getDay\cf4 ()]+\cf9 " "\cf4 +d.\cf10 getDate\cf4 ()+\cf9 ". "\cf4 +(d.\cf10 getMonth\cf4 ()+\cf8 1\cf4 )+\cf9 ". "\cf4 +d.\cf10 getFullYear\cf4 ();\}\
+\cf7 function\cf4  \cf10 buildSchool\cf4 ()\{\cf7 var\cf4  today=\cf7 new\cf4  \cf11 Date\cf4 ().\cf10 getDay\cf4 ();\cf7 var\cf4  h=\cf9 "<tr><th>Den</th><th>Hodiny</th></tr>"\cf4 ;\
+ \cf7 for\cf4 (\cf7 var\cf4  i=\cf8 0\cf4 ;i<SCHOOL.length;i++)\{\cf7 var\cf4  s=SCHOOL[i];h+=\cf9 "<tr"\cf4 +(s.day===today?\cf9 ' class="hl"'\cf4 :\cf9 ""\cf4 )+\cf9 "><td>"\cf4 +s.name+\cf9 "</td><td>"\cf4 +s.lessons.\cf10 join\cf4 (\cf9 " \'b7 "\cf4 )+\cf9 "</td></tr>"\cf4 ;\}\
+ document.\cf10 getElementById\cf4 (\cf9 "tschool"\cf4 ).innerHTML=h;\}\
+\cf7 function\cf4  \cf10 buildTrain\cf4 ()\{\cf7 var\cf4  h=\cf9 "<tr><th>Tr\'e9nink</th><th>\uc0\u268 as</th><th>Kde</th></tr>"\cf4 ;\
+ \cf7 for\cf4 (\cf7 var\cf4  i=\cf8 0\cf4 ;i<TRAININGS.length;i++)\{\cf7 var\cf4  t=TRAININGS[i];h+=\cf9 "<tr><td>"\cf4 +t.day+\cf9 "</td><td>"\cf4 +t.time+\cf9 "</td><td>"\cf4 +t.place+\cf9 "</td></tr>"\cf4 ;\}\
+ document.\cf10 getElementById\cf4 (\cf9 "ttrain"\cf4 ).innerHTML=h;\
+ \cf7 var\cf4  m=\cf9 "<tr><th>Z\'e1pas</th><th>\uc0\u268 as</th><th>Soupe\u345 </th><th>Kde</th><th>V\'fdsledek</th></tr>"\cf4 ;\
+ \cf7 for\cf4 (\cf7 var\cf4  j=\cf8 0\cf4 ;j<MATCHES.length;j++)\{\cf7 var\cf4  x=MATCHES[j];m+=\cf9 "<tr><td>"\cf4 +x.date+\cf9 "</td><td>"\cf4 +x.time+\cf9 "</td><td>"\cf4 +x.opp+\cf9 "</td><td>"\cf4 +x.where+\cf9 "</td><td>"\cf4 +(x.result||\cf9 "\'96"\cf4 )+\cf9 "</td></tr>"\cf4 ;\}\
+ document.\cf10 getElementById\cf4 (\cf9 "tmatch"\cf4 ).innerHTML=m;\}\
+\cf7 function\cf4  \cf10 buildTable\cf4 ()\{\cf7 var\cf4  h=\cf9 "<tr><th>#</th><th>T\'fdm</th><th>Z</th><th>V</th><th>R</th><th>P</th><th>Sk\'f3re</th><th>Body</th></tr>"\cf4 ;\
+ \cf7 for\cf4 (\cf7 var\cf4  i=\cf8 0\cf4 ;i<TABLE.length;i++)\{\cf7 var\cf4  t=TABLE[i];h+=\cf9 "<tr"\cf4 +(t.me?\cf9 ' class="hl"'\cf4 :\cf9 ""\cf4 )+\cf9 "><td>"\cf4 +(i+\cf8 1\cf4 )+\cf9 "</td><td>"\cf4 +t.team+\cf9 "</td><td>"\cf4 +t.p+\cf9 "</td><td>"\cf4 +t.w+\cf9 "</td><td>"\cf4 +t.d+\cf9 "</td><td>"\cf4 +t.l+\cf9 "</td><td>"\cf4 +t.score+\cf9 "</td><td>"\cf4 +t.pts+\cf9 "</td></tr>"\cf4 ;\}\
+ document.\cf10 getElementById\cf4 (\cf9 "ttable"\cf4 ).innerHTML=h;document.\cf10 getElementById\cf4 (\cf9 "tupd"\cf4 ).innerHTML=TABLE_UPDATED;\}\
+\cf7 function\cf4  \cf10 wIcon\cf4 (c)\{\cf7 if\cf4 (c===\cf8 0\cf4 )\cf7 return\cf9 "\uc0\u9728 \u65039 "\cf4 ;\cf7 if\cf4 (c<=\cf8 2\cf4 )\cf7 return\cf9 "\uc0\u55356 \u57124 \u65039 "\cf4 ;\cf7 if\cf4 (c===\cf8 3\cf4 )\cf7 return\cf9 "\uc0\u9729 \u65039 "\cf4 ;\cf7 if\cf4 (c===\cf8 45\cf4 ||c===\cf8 48\cf4 )\cf7 return\cf9 "\uc0\u55356 \u57131 \u65039 "\cf4 ;\cf7 if\cf4 (c>=\cf8 51\cf4 &&c<=\cf8 67\cf4 )\cf7 return\cf9 "\uc0\u55356 \u57127 \u65039 "\cf4 ;\cf7 if\cf4 (c>=\cf8 71\cf4 &&c<=\cf8 77\cf4 )\cf7 return\cf9 "\uc0\u10052 \u65039 "\cf4 ;\cf7 if\cf4 (c>=\cf8 80\cf4 &&c<=\cf8 82\cf4 )\cf7 return\cf9 "\uc0\u55356 \u57126 \u65039 "\cf4 ;\cf7 if\cf4 (c>=\cf8 85\cf4 &&c<=\cf8 86\cf4 )\cf7 return\cf9 "\uc0\u10052 \u65039 "\cf4 ;\cf7 if\cf4 (c>=\cf8 95\cf4 )\cf7 return\cf9 "\uc0\u9928 \u65039 "\cf4 ;\cf7 return\cf9 "\uc0\u55356 \u57121 \u65039 "\cf4 ;\}\
+\cf7 function\cf4  \cf10 loadWeather\cf4 ()\{\
+ \cf7 var\cf4  url=\cf9 "https://api.open-meteo.com/v1/forecast?latitude="\cf4 +CONFIG.lat+\cf9 "&longitude="\cf4 +CONFIG.lon+\cf9 "&current=temperature_2m,weather_code,wind_speed_10m,wind_gusts_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FPrague&forecast_days=5"\cf4 ;\
+ \cf7 var\cf4  x=\cf7 new\cf4  \cf11 XMLHttpRequest\cf4 ();x.\cf10 open\cf4 (\cf9 "GET"\cf4 ,url,true);\
+ x.\cf10 onreadystatechange\cf4 =\cf7 function\cf4 ()\{\cf7 if\cf4 (x.readyState!==\cf8 4\cf4 )\cf7 return\cf4 ;\
+  \cf7 if\cf4 (x.status!==\cf8 200\cf4 )\{document.\cf10 getElementById\cf4 (\cf9 "wnow"\cf4 ).innerHTML=\cf9 "Po\uc0\u269 as\'ed se nepoda\u345 ilo na\u269 \'edst"\cf4 ;\cf7 return\cf4 ;\}\
+  \cf7 var\cf4  d=JSON.\cf10 parse\cf4 (x.responseText);\cf7 var\cf4  c=d.current;\
+  document.\cf10 getElementById\cf4 (\cf9 "wnow"\cf4 ).innerHTML=\cf9 '<div class="big">'\cf4 +\cf10 wIcon\cf4 (c.weather_code)+\cf9 " "\cf4 +Math.\cf10 round\cf4 (c.temperature_2m)+\cf9 ' \'b0C</div><div class="small">v\'edtr '\cf4 +Math.\cf10 round\cf4 (c.wind_speed_10m)+\cf9 " km/h, n\'e1razy "\cf4 +Math.\cf10 round\cf4 (c.wind_gusts_10m)+\cf9 " km/h</div><p></p>"\cf4 ;\
+  \cf7 var\cf4  dn=[\cf9 "Ne"\cf4 ,\cf9 "Po"\cf4 ,\cf9 "\'dat"\cf4 ,\cf9 "St"\cf4 ,\cf9 "\uc0\u268 t"\cf4 ,\cf9 "P\'e1"\cf4 ,\cf9 "So"\cf4 ];\cf7 var\cf4  h=\cf9 ""\cf4 ;\
+  \cf7 for\cf4 (\cf7 var\cf4  i=\cf8 0\cf4 ;i<d.daily.time.length;i++)\{\cf7 var\cf4  dt=\cf7 new\cf4  \cf11 Date\cf4 (d.daily.time[i]+\cf9 "T12:00:00"\cf4 );\
+   h+=\cf9 '<div class="card"><div>'\cf4 +dn[dt.\cf10 getDay\cf4 ()]+\cf9 " "\cf4 +dt.\cf10 getDate\cf4 ()+\cf9 '.</div><div class="ic">'\cf4 +\cf10 wIcon\cf4 (d.daily.weather_code[i])+\cf9 "</div><div>"\cf4 +Math.\cf10 round\cf4 (d.daily.temperature_2m_max[i])+\cf9 "\'b0 / "\cf4 +Math.\cf10 round\cf4 (d.daily.temperature_2m_min[i])+\cf9 '\'b0</div><div class="small">'\cf4 +d.daily.precipitation_sum[i]+\cf9 " mm</div></div>"\cf4 ;\}\
+  document.\cf10 getElementById\cf4 (\cf9 "wdays"\cf4 ).innerHTML=h;document.\cf10 getElementById\cf4 (\cf9 "wnote"\cf4 ).innerHTML=\cf9 "Data: Open-Meteo.com"\cf4 ;\};\
+ x.\cf10 send\cf4 ();\}\
+\cf7 function\cf4  \cf10 show\cf4 (i)\{cur=(i+slides.length)%slides.length;\cf7 var\cf4  dots=\cf9 ""\cf4 ;\
+ \cf7 for\cf4 (\cf7 var\cf4  k=\cf8 0\cf4 ;k<slides.length;k++)\{document.\cf10 getElementById\cf4 (slides[k]).className=\cf9 "slide"\cf4 +(k===cur?\cf9 " on"\cf4 :\cf9 ""\cf4 );dots+=\cf9 '<span class="dot'\cf4 +(k===cur?\cf9 " on"\cf4 :\cf9 ""\cf4 )+\cf9 '"></span>'\cf4 ;\}\
+ document.\cf10 getElementById\cf4 (\cf9 "dots"\cf4 ).innerHTML=dots;\}\
+\cf7 function\cf4  \cf10 restart\cf4 ()\{\cf7 if\cf4 (timer)\cf10 clearInterval\cf4 (timer);timer=\cf10 setInterval\cf4 (\cf7 function\cf4 ()\{\cf10 show\cf4 (cur+\cf8 1\cf4 );\},CONFIG.secondsPerSlide*\cf8 1000\cf4 );\}\
+document.body.\cf10 addEventListener\cf4 (\cf9 "click"\cf4 ,\cf7 function\cf4 (e)\{\cf10 show\cf4 (e.clientX<window.innerWidth/\cf8 2\cf4 ?cur-\cf8 1\cf4 :cur+\cf8 1\cf4 );\cf10 restart\cf4 ();\});\
+\cf10 buildSchool\cf4 ();\cf10 buildTrain\cf4 ();\cf10 buildTable\cf4 ();\cf10 tick\cf4 ();\cf10 setInterval\cf4 (tick,\cf8 10000\cf4 );\
+\cf7 if\cf4 (!window.MOCK)\{\cf10 loadWeather\cf4 ();\cf10 setInterval\cf4 (loadWeather,\cf8 30\cf4 *\cf8 60\cf4 *\cf8 1000\cf4 );\}\
+\cf10 show\cf4 (\cf8 0\cf4 );\cf10 restart\cf4 ();\
+</script>\
+</body>\
+</html>}
