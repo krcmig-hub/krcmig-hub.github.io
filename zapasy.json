@@ -1,0 +1,125 @@
+{
+ "tym": "TJ Horní Libchava/Kamenice",
+ "zapasy": [
+  {
+   "kolo": 1,
+   "datum": "2026-10-17",
+   "cas": "10:00",
+   "domaci": "FK Stráž pod Ralskem",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": "11:3"
+  },
+  {
+   "kolo": 2,
+   "datum": "2026-10-24",
+   "cas": "12:30",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "TJ Lokomotiva Č.Lípa",
+   "skore": "15:2"
+  },
+  {
+   "kolo": 3,
+   "datum": "2027-04-03",
+   "cas": "10:00",
+   "domaci": "TJ Slavoj Dubá",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": ""
+  },
+  {
+   "kolo": 4,
+   "datum": "2026-08-29",
+   "cas": "13:00",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "FK Kravaře/Skalice",
+   "skore": "4:7"
+  },
+  {
+   "kolo": 5,
+   "datum": "2026-09-05",
+   "cas": "10:00",
+   "domaci": "TJ Jiskra Mimoň B",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": "6:12"
+  },
+  {
+   "kolo": 6,
+   "datum": "2026-09-12",
+   "cas": "13:00",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "TJ Jiskra Mimoň A",
+   "skore": "3:5"
+  },
+  {
+   "kolo": 7,
+   "datum": "2026-09-20",
+   "cas": "10:00",
+   "domaci": "TJ Jiskra Nový Oldřichov",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": "2:11"
+  },
+  {
+   "kolo": 8,
+   "datum": "2026-09-26",
+   "cas": "13:00",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "SK Žibřidice/Dubnice",
+   "skore": "20:3"
+  },
+  {
+   "kolo": 9,
+   "datum": "2026-10-03",
+   "cas": "10:00",
+   "domaci": "TJ Jestřebí-Provodín",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": "2:6"
+  },
+  {
+   "kolo": 10,
+   "datum": "2026-10-10",
+   "cas": "13:00",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "TJ Zákupy",
+   "skore": "23:3"
+  },
+  {
+   "kolo": 11,
+   "datum": "2027-05-08",
+   "cas": "10:00",
+   "domaci": "FK - Cvikov",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": ""
+  },
+  {
+   "kolo": 12,
+   "datum": "2027-05-01",
+   "cas": "10:00",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "TJ Doksy",
+   "skore": ""
+  },
+  {
+   "kolo": 13,
+   "datum": "2027-04-10",
+   "cas": "10:00",
+   "domaci": "FK Brniště",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": ""
+  },
+  {
+   "kolo": 14,
+   "datum": "2027-04-18",
+   "cas": "10:00",
+   "domaci": "SK Spartak Žandov",
+   "hoste": "TJ Horní Libchava/Kamenice",
+   "skore": ""
+  },
+  {
+   "kolo": 15,
+   "datum": "2027-04-24",
+   "cas": "12:30",
+   "domaci": "TJ Horní Libchava/Kamenice",
+   "hoste": "SK Družba Bukovany",
+   "skore": ""
+  }
+ ]
+}
