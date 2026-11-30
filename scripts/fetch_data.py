@@ -130,27 +130,50 @@ def season_ok(text):
     return (not years) or max(years) >= datetime.now(PRAGUE).year - (0 if datetime.now(PRAGUE).month >= 7 else 1)
 
 
+def cell_text(td):
+    t = clean(td.get_text(" "))
+    if t:
+        return t
+    for tag in td.find_all(["img", "a", "span"]):
+        for attr in ("alt", "title"):
+            v = tag.get(attr)
+            if v and clean(v):
+                return clean(v)
+    return ""
+
+
 def parse_cz_table(html):
     soup = BeautifulSoup(html, "html.parser")
-    for tbl in soup.find_all("table"):
-        head = [clean(c.get_text()) for c in tbl.find_all("tr")[0].find_all(["th", "td"])] if tbl.find("tr") else []
-        if "Klub" in head and "B" in head:
-            idx = {h: i for i, h in enumerate(head)}
-            rows = []
-            for tr in tbl.find_all("tr")[1:]:
-                tds = [clean(c.get_text(" ")) for c in tr.find_all(["td", "th"])]
-                if len(tds) < len(head):
-                    continue
-                try:
-                    gf = re.sub(r"\D", "", tds[idx["G+"]]) if "G+" in idx else "0"
-                    ga = re.sub(r"\D", "", tds[idx["G-"]]) if "G-" in idx else "0"
-                    rows.append({"poz": int(re.sub(r"\D", "", tds[0]) or len(rows) + 1),
-                                 "tym": tds[idx["Klub"]], "z": int(tds[idx["Z"]]),
-                                 "skore": "%s:%s" % (gf, ga), "b": int(tds[idx["B"]])})
-                except Exception:
-                    continue
-            if rows:
-                return rows
+    tables = soup.find_all("table")
+    log("  tabulek v HTML:", len(tables))
+    for tbl in tables:
+        trs = tbl.find_all("tr")
+        if not trs:
+            continue
+        head = [clean(c.get_text()) for c in trs[0].find_all(["th", "td"])]
+        log("  hlavicka:", head)
+        if "B" not in head and "Body" not in head:
+            continue
+        name_i = next((i for i, h in enumerate(head) if h in ("Klub", "Tým", "Tym", "Mužstvo")), 1)
+        pts_i = head.index("B") if "B" in head else head.index("Body")
+        z_i = next((i for i, h in enumerate(head) if h in ("Z", "Záp")), 2)
+        rows = []
+        for tr in trs[1:]:
+            tds = [cell_text(c) for c in tr.find_all(["td", "th"])]
+            if len(tds) <= max(name_i, pts_i, z_i):
+                continue
+            score = next((re.sub(r"\s", "", t) for t in tds if re.fullmatch(r"\d+\s*:\s*\d+", t)), None)
+            if score is None and "G+" in head and "G-" in head:
+                score = "%s:%s" % (re.sub(r"\D", "", tds[head.index("G+")]), re.sub(r"\D", "", tds[head.index("G-")]))
+            try:
+                rows.append({"poz": int(re.sub(r"\D", "", tds[0]) or len(rows) + 1),
+                             "tym": tds[name_i], "z": int(re.sub(r"\D", "", tds[z_i])),
+                             "skore": score or "-", "b": int(re.sub(r"\D", "", tds[pts_i]))})
+            except Exception:
+                continue
+        if rows:
+            log("  prvni radek:", rows[0])
+            return rows
     return []
 
 
