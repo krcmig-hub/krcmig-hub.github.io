@@ -131,14 +131,22 @@ def season_ok(text):
 
 
 def cell_text(td):
-    t = clean(td.get_text(" "))
+    parts = []
+    for c in td.children:
+        if getattr(c, "name", None) in ("td", "th", "tr"):
+            continue
+        parts.append(c.get_text(" ") if hasattr(c, "get_text") else str(c))
+    t = clean(" ".join(parts))
     if t:
         return t
-    for tag in td.find_all(["img", "a", "span"]):
-        for attr in ("alt", "title"):
-            v = tag.get(attr)
-            if v and clean(v):
-                return clean(v)
+    for c in td.children:
+        if getattr(c, "name", None) in ("td", "th", "tr") or not hasattr(c, "find_all"):
+            continue
+        for tag in [c] + c.find_all(["img", "a", "span"]):
+            for attr in ("alt", "title"):
+                v = tag.get(attr)
+                if v and clean(v):
+                    return clean(v)
     return ""
 
 
