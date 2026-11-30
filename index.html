@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nástěnka</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1d33;color:#fff;font-family:-apple-system,Helvetica,Arial,sans-serif;overflow:hidden}
+#top{display:flex;justify-content:space-between;align-items:center;padding:14px 26px;background:#08162a;font-size:26px}
+#clock{font-weight:bold;font-size:36px}
+#stage{position:absolute;top:66px;bottom:44px;left:0;right:0;padding:18px 24px}
+.slide{display:none;height:100%}.slide.on{display:block}
+h1{margin:0 0 14px;font-size:40px;color:#ffd24d}
+h2{margin:0 0 8px;font-size:28px;color:#ffd24d}
+h3{margin:14px 0 4px;font-size:18px;color:#9ec3ee;text-transform:uppercase;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;font-size:26px}
+td,th{padding:9px 10px;border-bottom:1px solid #2b4466;text-align:left}
+th{color:#9ec3ee;font-size:20px}
+td.n,th.n{text-align:right}
+tr.hl td{background:#1d4b7a;font-weight:bold}
+tr.w td:last-child{color:#3ddc84;font-weight:bold}
+tr.l td:last-child{color:#ff6b6b;font-weight:bold}
+tr.d td:last-child{color:#ffd24d;font-weight:bold}
+.big{font-size:90px;font-weight:bold}
+.row{display:flex;flex-wrap:wrap}
+.card{background:#12294a;border-radius:18px;padding:16px 22px;margin:0 14px 14px 0;min-width:170px;text-align:center;font-size:28px}
+.card .ic{font-size:58px}
+.small{font-size:22px;color:#9ec3ee}
+.box{background:#12294a;border-radius:16px;padding:14px 20px;margin-bottom:14px;font-size:28px}
+.box b{color:#ffd24d}
+.cols{display:flex;height:100%}
+.col{flex:1;margin:0 8px;background:#0f2540;border-radius:16px;padding:12px 14px;overflow:hidden}
+.col table{font-size:19px}.col td,.col th{padding:4px 6px}.col th{font-size:15px}
+.m{display:flex;justify-content:space-between;font-size:18px;padding:3px 0;border-bottom:1px solid #26405f}
+.m b{color:#ffd24d;min-width:50px;text-align:center}.m .d{color:#9ec3ee;min-width:60px}.m .t{flex:1}
+#dots{position:absolute;bottom:12px;left:0;right:0;text-align:center}
+.dot{display:inline-block;width:14px;height:14px;border-radius:7px;background:#33507a;margin:0 6px}.dot.on{background:#ffd24d}
+</style>
+</head>
+<body>
+<div id="top"><div id="date"></div><div id="title"></div><div id="clock"></div></div>
+<div id="stage"></div>
+<div id="dots"></div>
+<script>
+/* ===== NASTAVENI ===== */
+var CONFIG = {lat:50.6855, lon:14.5375, seconds:15, team:"TJ Horní Libchava/Kamenice",
+  highlight:["Arsenal Česká Lípa"], winterDays:21};
+var SCHOOL = [
+ {day:1,name:"Pondělí",lessons:["čeština","matematika","přírodověda","vlastivěda","angličtina"]},
+ {day:2,name:"Úterý",lessons:["čeština","angličtina","přírodověda","výtvarka","pracovky"]},
+ {day:3,name:"Středa",lessons:["čeština","matematika","vlastivěda","výtvarka","informatika"]},
+ {day:4,name:"Čtvrtek",lessons:["tělocvik","hudebka","čeština","matematika","angličtina","matematika"]},
+ {day:5,name:"Pátek",lessons:["čeština","matematika","tělocvik","angličtina","čeština"]}
+];
+var TRAININGS = [
+ {day:3,name:"Středa",time:"16:00 – 17:00",place:"tělocvična ZŠ Horní Libchava"},
+ {day:5,name:"Pátek",time:"17:45 – 19:30",place:"tělocvična ZŠ Sever Česká Lípa"}
+];
+/* ===================== */
+var W={cur:null,days:null}, Z=[], LIGY=[], UPD="", cur=0, timer=null, order=[];
+function pad(n){return n<10?"0"+n:""+n;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function getJSON(url,cb){var x=new XMLHttpRequest();x.open("GET",url+"?t="+new Date().getTime(),true);
+ x.onreadystatechange=function(){if(x.readyState!==4)return;
+  if(x.status===200||(x.status===0&&x.responseText)){try{cb(JSON.parse(x.responseText));}catch(e){cb(null);}}else{cb(null);}};x.send();}
+function tick(){var d=new Date();var dn=["neděle","pondělí","úterý","středa","čtvrtek","pátek","sobota"];
+ document.getElementById("clock").innerHTML=pad(d.getHours())+":"+pad(d.getMinutes());
+ document.getElementById("date").innerHTML=dn[d.getDay()]+" "+d.getDate()+". "+(d.getMonth()+1)+". "+d.getFullYear();}
+function wIcon(c){if(c===0)return"☀️";if(c<=2)return"🌤️";if(c===3)return"☁️";if(c===45||c===48)return"🌫️";if(c>=51&&c<=67)return"🌧️";if(c>=71&&c<=77)return"❄️";if(c>=80&&c<=82)return"🌦️";if(c>=85&&c<=86)return"❄️";if(c>=95)return"⛈️";return"🌡️";}
+function loadWeather(){
+ var url="https://api.open-meteo.com/v1/forecast?latitude="+CONFIG.lat+"&longitude="+CONFIG.lon+"&current=temperature_2m,weather_code,wind_speed_10m,wind_gusts_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FPrague&forecast_days=5";
+ var x=new XMLHttpRequest();x.open("GET",url,true);
+ x.onreadystatechange=function(){if(x.readyState!==4)return;
+  if(x.status===200){try{var d=JSON.parse(x.responseText);W.cur=d.current;W.days=d.daily;}catch(e){}}
+  render();};
+ x.send();}
+function sWeather(){
+ var h="<h1>Počasí – Česká Lípa</h1>";
+ if(!W.cur){return h+'<div class="big">…</div><div class="small">Počasí se nepodařilo načíst</div>';}
+ var c=W.cur;
+ h+='<div class="big">'+wIcon(c.weather_code)+" "+Math.round(c.temperature_2m)+' °C</div><div class="small">vítr '+Math.round(c.wind_speed_10m)+" km/h, nárazy "+Math.round(c.wind_gusts_10m)+' km/h</div><p></p><div class="row">';
+ var dn=["Ne","Po","Út","St","Čt","Pá","So"],d=W.days;
+ for(var i=0;i<d.time.length;i++){var dt=new Date(d.time[i]+"T12:00:00");
+  h+='<div class="card"><div>'+dn[dt.getDay()]+" "+dt.getDate()+'.</div><div class="ic">'+wIcon(d.weather_code[i])+"</div><div>"+Math.round(d.temperature_2m_max[i])+"° / "+Math.round(d.temperature_2m_min[i])+'°</div><div class="small">'+d.precipitation_sum[i]+" mm</div></div>";}
+ return h+'</div><div class="small">Data: Open-Meteo.com</div>';}
+function sSchool(){var today=new Date().getDay();
+ var h="<h1>Rozvrh – škola</h1><table><tr><th>Den</th><th>Hodiny</th></tr>";
+ for(var i=0;i<SCHOOL.length;i++){var s=SCHOOL[i];h+="<tr"+(s.day===today?' class="hl"':"")+"><td>"+s.name+"</td><td>"+s.lessons.join(" · ")+"</td></tr>";}
+ return h+"</table>";}
+function mdate(m){var p=m.datum.split("-");var t=m.cas.split(":");return new Date(+p[0],+p[1]-1,+p[2],+t[0],+t[1]);}
+function fmt(m){var d=mdate(m);var dn=["ne","po","út","st","čt","pá","so"];return dn[d.getDay()]+" "+d.getDate()+". "+(d.getMonth()+1)+". "+m.cas;}
+function res(m){ // vrací {cls,text}
+ var me=CONFIG.team, home=m.domaci===me; var p=m.skore.split(":");var a=+p[0],b=+p[1];
+ var mine=home?a:b, opp=home?b:a; return {cls:mine>opp?"w":(mine<opp?"l":"d"),text:mine>opp?"výhra":(mine<opp?"prohra":"remíza"),mine:mine,opp:opp};}
+function sTrain(){
+ var now=new Date(),h="<h1>Fotbal – tréninky a zápasy</h1>";
+ var next=null;for(var i=0;i<Z.length;i++){if(!Z[i].skore&&mdate(Z[i])>=now&&(!next||mdate(Z[i])<mdate(next)))next=Z[i];}
+ if(next){var days=Math.ceil((mdate(next)-now)/86400000);
+  if(days>CONFIG.winterDays)h+='<div class="box"><b>Zimní přestávka</b> – další zápas za '+days+" dní ("+fmt(next)+")</div>";
+  else h+='<div class="box"><b>Nejbližší zápas:</b> '+esc(next.domaci)+" – "+esc(next.hoste)+"<br>"+fmt(next)+" (za "+days+" dní)</div>";}
+ h+="<table><tr><th>Trénink</th><th>Čas</th><th>Kde</th></tr>";var today=now.getDay();
+ for(var j=0;j<TRAININGS.length;j++){var t=TRAININGS[j];h+="<tr"+(t.day===today?' class="hl"':"")+"><td>"+t.name+"</td><td>"+t.time+"</td><td>"+t.place+"</td></tr>";}
+ return h+"</table>";}
+function sMatches(){
+ var now=new Date(),h="<h1>Zápasy – Starší přípravka</h1>";
+ if(!Z.length)return h+'<div class="small">Zápasy se nepodařilo načíst (soubor zapasy.json)</div>';
+ var played=[],future=[];
+ for(var i=0;i<Z.length;i++){(Z[i].skore?played:future).push(Z[i]);}
+ played.sort(function(a,b){return mdate(b)-mdate(a);});future.sort(function(a,b){return mdate(a)-mdate(b);});
+ var w=0,d=0,l=0,gf=0,ga=0;for(var k=0;k<played.length;k++){var r=res(played[k]);gf+=r.mine;ga+=r.opp;if(r.cls==="w")w++;else if(r.cls==="l")l++;else d++;}
+ h+='<div class="box"><b>Bilance:</b> '+w+" výher · "+d+" remíz · "+l+" proher · skóre "+gf+":"+ga+" · "+(w*3+d)+" b.</div>";
+ h+="<h3>Poslední zápasy</h3><table>";
+ for(var a=0;a<Math.min(4,played.length);a++){var m=played[a],rr=res(m);h+='<tr class="'+rr.cls+'"><td>'+fmt(m).split(" ").slice(1,3).join(" ")+"</td><td>"+esc(m.domaci)+" – "+esc(m.hoste)+"</td><td>"+m.skore+"</td><td>"+rr.text+"</td></tr>";}
+ h+="</table><h3>Příští zápasy</h3><table>";
+ for(var b=0;b<Math.min(4,future.length);b++){var f=future[b];h+="<tr><td>"+fmt(f)+"</td><td>"+esc(f.domaci)+" – "+esc(f.hoste)+"</td></tr>";}
+ return h+"</table>";}
+function isHL(name){for(var i=0;i<CONFIG.highlight.length;i++){if(name.indexOf(CONFIG.highlight[i])>-1)return true;}return false;}
+function leagueHtml(L){
+ var h='<div class="col"><h2>'+esc(L.nazev)+'</h2><table><tr><th>#</th><th>Tým</th><th class="n">Z</th><th class="n">Skóre</th><th class="n">B</th></tr>';
+ var T=L.tabulka||[],shown=6;
+ function row(t,i){return "<tr"+(isHL(t.tym)?' class="hl"':"")+"><td>"+(t.poz||i+1)+"</td><td>"+esc(t.tym)+'</td><td class="n">'+t.z+'</td><td class="n">'+t.skore+'</td><td class="n"><b>'+t.b+"</b></td></tr>";}
+ for(var i=0;i<T.length&&i<shown;i++)h+=row(T[i],i);
+ for(var j=shown;j<T.length;j++){if(isHL(T[j].tym)){h+='<tr><td colspan="5" class="small">…</td></tr>'+row(T[j],j);}}
+ h+="</table>";
+ if(L.vysledky&&L.vysledky.length){h+="<h3>Poslední výsledky</h3>";
+  for(var a=0;a<Math.min(3,L.vysledky.length);a++){var m=L.vysledky[a];h+='<div class="m"><span class="t">'+esc(m.d)+'</span><b>'+m.s+'</b><span class="t" style="text-align:right">'+esc(m.h)+"</span></div>";}}
+ if(L.zapasy&&L.zapasy.length){h+="<h3>Nejbližší zápasy</h3>";
+  for(var b=0;b<Math.min(3,L.zapasy.length);b++){var n=L.zapasy[b];h+='<div class="m"><span class="d">'+esc(n.d)+'</span><span class="t">'+esc(n.h)+"</span></div>";}}
+ return h+"</div>";}
+function sLeagues(i){
+ var h='<div class="cols">';h+=leagueHtml(LIGY[i]);if(LIGY[i+1])h+=leagueHtml(LIGY[i+1]);
+ return h+"</div>";}
+function buildOrder(){
+ order=[{t:"Počasí",f:sWeather},{t:"Škola",f:sSchool},{t:"Tréninky",f:sTrain},{t:"Zápasy",f:sMatches}];
+ for(var i=0;i<LIGY.length;i+=2){(function(k){
+  var t=LIGY[k].nazev+(LIGY[k+1]?" · "+LIGY[k+1].nazev:"");
+  order.push({t:t,f:function(){return sLeagues(k);}});})(i);}}
+function render(){
+ if(cur>=order.length)cur=0;
+ document.getElementById("stage").innerHTML='<div class="slide on">'+order[cur].f()+"</div>";
+ document.getElementById("title").innerHTML=order[cur].t;
+ var d="";for(var q=0;q<order.length;q++)d+='<span class="dot'+(q===cur?" on":"")+'"></span>';
+ document.getElementById("dots").innerHTML=d;}
+function go(i){cur=(i+order.length)%order.length;render();}
+function restart(){if(timer)clearInterval(timer);timer=setInterval(function(){go(cur+1);},CONFIG.seconds*1000);}
+document.body.addEventListener("click",function(e){go(e.clientX<window.innerWidth/2?cur-1:cur+1);restart();});
+function loadData(){
+ getJSON("zapasy.json",function(d){if(d){Z=d.zapasy||[];}render();});
+ getJSON("data.json",function(d){if(d&&d.ligy){LIGY=d.ligy;UPD=d.updated||"";buildOrder();}render();});}
+buildOrder();tick();setInterval(tick,10000);
+loadWeather();setInterval(loadWeather,30*60*1000);
+loadData();setInterval(loadData,60*60*1000);
+render();restart();
+</script>
+</body>
+</html>
