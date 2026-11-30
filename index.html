@@ -6,6 +6,7 @@
 <title>Nástěnka</title>
 <style>
 *{box-sizing:border-box}
+html,body{height:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:#0b1d33;color:#fff;font-family:-apple-system,Helvetica,Arial,sans-serif;overflow:hidden}
 #top{display:flex;justify-content:space-between;align-items:center;padding:14px 26px;background:#08162a;font-size:26px}
 #clock{font-weight:bold;font-size:36px}
@@ -33,7 +34,7 @@ tr.d td:last-child{color:#ffd24d;font-weight:bold}
 .col{flex:1;margin:0 8px;background:#0f2540;border-radius:16px;padding:12px 14px;overflow:hidden}
 .col table{font-size:19px}.col td,.col th{padding:4px 6px}.col th{font-size:15px}
 .m{display:flex;justify-content:space-between;font-size:18px;padding:3px 0;border-bottom:1px solid #26405f}
-.m b{color:#ffd24d;min-width:50px;text-align:center}.m .d{color:#9ec3ee;min-width:60px}.m .t{flex:1}
+.m b{color:#ffd24d;min-width:50px;text-align:center}.m .d{color:#9ec3ee;min-width:130px;padding-right:12px;white-space:nowrap}.m .t{flex:1}
 #dots{position:absolute;bottom:12px;left:0;right:0;text-align:center}
 .dot{display:inline-block;width:14px;height:14px;border-radius:7px;background:#33507a;margin:0 6px}.dot.on{background:#ffd24d}
 </style>
@@ -144,7 +145,7 @@ function render(){
  document.getElementById("dots").innerHTML=d;}
 function go(i){cur=(i+order.length)%order.length;render();}
 function restart(){if(timer)clearInterval(timer);timer=setInterval(function(){go(cur+1);},CONFIG.seconds*1000);}
-document.body.addEventListener("click",function(e){go(e.clientX<window.innerWidth/2?cur-1:cur+1);restart();});
+document.addEventListener("click",function(e){go(e.clientX<window.innerWidth/2?cur-1:cur+1);restart();});
 function loadData(){
  getJSON("zapasy.json",function(d){if(d){Z=d.zapasy||[];}render();});
  getJSON("data.json",function(d){if(d&&d.ligy){LIGY=d.ligy;UPD=d.updated||"";buildOrder();}render();});}
