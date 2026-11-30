@@ -1,14 +1,10 @@
-
-name: Aktualizace dat lig
-
+ame: Aktualizace dat lig
 on:
   schedule:
     - cron: "10 5,9,13,17,20 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   update:
     runs-on: ubuntu-latest
