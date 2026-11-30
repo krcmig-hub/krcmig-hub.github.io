@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:59",
+ "updated": "2026-11-30 21:51",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -483,24 +483,24 @@
     },
     {
      "poz": 10,
+     "tym": "Atalanta",
+     "z": 13,
+     "skore": "23:25",
+     "b": 18
+    },
+    {
+     "poz": 11,
      "tym": "Cagliari",
      "z": 12,
      "skore": "10:17",
      "b": 16
     },
     {
-     "poz": 11,
+     "poz": 12,
      "tym": "Genoa",
      "z": 13,
      "skore": "13:20",
      "b": 16
-    },
-    {
-     "poz": 12,
-     "tym": "Atalanta",
-     "z": 12,
-     "skore": "21:24",
-     "b": 15
     },
     {
      "poz": 13,
@@ -511,16 +511,16 @@
     },
     {
      "poz": 14,
-     "tym": "Lecce",
-     "z": 12,
-     "skore": "12:25",
+     "tym": "Monza",
+     "z": 13,
+     "skore": "20:29",
      "b": 10
     },
     {
      "poz": 15,
-     "tym": "Monza",
+     "tym": "Lecce",
      "z": 13,
-     "skore": "20:29",
+     "skore": "13:27",
      "b": 10
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lecce",
+     "s": "1:2",
+     "h": "Atalanta"
+    },
+    {
      "d": "Como",
      "s": "3:0",
      "h": "Juventus"
@@ -569,18 +574,9 @@
      "d": "AS Roma",
      "s": "4:0",
      "h": "Monza"
-    },
-    {
-     "d": "Sassuolo",
-     "s": "0:0",
-     "h": "Napoli"
     }
    ],
    "zapasy": [
-    {
-     "d": "30. 11. 18:30",
-     "h": "Lecce – Atalanta"
-    },
     {
      "d": "30. 11. 20:45",
      "h": "Cagliari – AC Milan"
@@ -588,6 +584,10 @@
     {
      "d": "4. 12. 20:45",
      "h": "Bologna – AS Roma"
+    },
+    {
+     "d": "5. 12. 15:00",
+     "h": "Monza – Como"
     }
    ]
   },
