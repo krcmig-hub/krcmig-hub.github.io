@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Nástěnka</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1d33;color:#fff;font-family:-apple-system,Helvetica,Arial,sans-serif;overflow:hidden}
+#top{display:flex;justify-content:space-between;align-items:center;padding:20px 30px;font-size:34px;background:#08162a}
+#clock{font-weight:bold;font-size:44px}
+#stage{position:absolute;top:90px;bottom:60px;left:0;right:0;padding:30px}
+.slide{display:none;height:100%}
+.slide.on{display:block}
+h1{margin:0 0 20px;font-size:48px;color:#ffd24d}
+table{width:100%;border-collapse:collapse;font-size:32px}
+td,th{padding:12px 14px;border-bottom:1px solid #2b4466;text-align:left}
+th{color:#9ec3ee;font-size:26px}
+tr.hl td{background:#1d4b7a;font-weight:bold}
+.big{font-size:100px;font-weight:bold}
+.row{display:flex;flex-wrap:wrap}
+.card{background:#12294a;border-radius:18px;padding:20px 26px;margin:0 16px 16px 0;min-width:170px;text-align:center;font-size:30px}
+.card .ic{font-size:64px}
+#dots{position:absolute;bottom:18px;left:0;right:0;text-align:center}
+.dot{display:inline-block;width:18px;height:18px;border-radius:9px;background:#33507a;margin:0 8px}
+.dot.on{background:#ffd24d}
+.small{font-size:24px;color:#9ec3ee}
+</style>
+</head>
+<body>
+<div id="top"><div id="date"></div><div id="clock"></div></div>
+<div id="stage">
+<div class="slide" id="s-weather"><h1>Počasí – Česká Lípa</h1><div id="wnow">Načítám…</div><div class="row" id="wdays"></div><div class="small" id="wnote"></div></div>
+<div class="slide" id="s-school"><h1>Rozvrh – škola</h1><table id="tschool"></table></div>
+<div class="slide" id="s-train"><h1>Fotbal – tréninky a zápasy</h1><table id="ttrain"></table><p></p><table id="tmatch"></table></div>
+<div class="slide" id="s-info"><h1>Fotbal – tabulka a výsledky</h1><table id="ttable"></table><p class="small" id="tupd"></p></div>
+</div>
+<div id="dots"></div>
+<script>
+/* ===== TADY SI UPRAVUJEŠ DATA ===== */
+var CONFIG = {lat:50.6855, lon:14.5375, secondsPerSlide:15};
+var SCHOOL = [
+ {day:1,name:"Pondělí",lessons:["Čeština","Matematika","Angličtina","Přírodověda","Tělocvik"]},
+ {day:2,name:"Úterý",lessons:["Matematika","Čeština","Vlastivěda","Hudebka"]},
+ {day:3,name:"Středa",lessons:["Čeština","Matematika","Angličtina","Výtvarka"]},
+ {day:4,name:"Čtvrtek",lessons:["Matematika","Přírodověda","Čeština","Tělocvik"]},
+ {day:5,name:"Pátek",lessons:["Čeština","Angličtina","Matematika"]}
+];
+var TRAININGS = [{day:"Úterý",time:"16:30",place:"Hřiště"},{day:"Čtvrtek",time:"16:30",place:"Hřiště"}];
+var MATCHES = [
+ {date:"6. 12.",time:"09:00",opp:"FK Soupeř A",where:"venku",result:""},
+ {date:"29. 11.",time:"09:00",opp:"TJ Soupeř B",where:"doma",result:"3:1"}
+];
+var TABLE = [
+ {team:"Náš tým",p:10,w:7,d:2,l:1,score:"35:12",pts:23,me:true},
+ {team:"FK Soupeř A",p:10,w:6,d:2,l:2,score:"28:15",pts:20},
+ {team:"TJ Soupeř B",p:10,w:4,d:3,l:3,score:"20:18",pts:15}
+];
+var TABLE_UPDATED = "naposledy upraveno ručně";
+/* ================================== */
+var slides=["s-weather","s-school","s-train","s-info"];var cur=0,timer=null;
+function pad(n){return n<10?"0"+n:""+n;}
+function tick(){var d=new Date();var dn=["neděle","pondělí","úterý","středa","čtvrtek","pátek","sobota"];
+ document.getElementById("clock").innerHTML=pad(d.getHours())+":"+pad(d.getMinutes());
+ document.getElementById("date").innerHTML=dn[d.getDay()]+" "+d.getDate()+". "+(d.getMonth()+1)+". "+d.getFullYear();}
+function buildSchool(){var today=new Date().getDay();var h="<tr><th>Den</th><th>Hodiny</th></tr>";
+ for(var i=0;i<SCHOOL.length;i++){var s=SCHOOL[i];h+="<tr"+(s.day===today?' class="hl"':"")+"><td>"+s.name+"</td><td>"+s.lessons.join(" · ")+"</td></tr>";}
+ document.getElementById("tschool").innerHTML=h;}
+function buildTrain(){var h="<tr><th>Trénink</th><th>Čas</th><th>Kde</th></tr>";
+ for(var i=0;i<TRAININGS.length;i++){var t=TRAININGS[i];h+="<tr><td>"+t.day+"</td><td>"+t.time+"</td><td>"+t.place+"</td></tr>";}
+ document.getElementById("ttrain").innerHTML=h;
+ var m="<tr><th>Zápas</th><th>Čas</th><th>Soupeř</th><th>Kde</th><th>Výsledek</th></tr>";
+ for(var j=0;j<MATCHES.length;j++){var x=MATCHES[j];m+="<tr><td>"+x.date+"</td><td>"+x.time+"</td><td>"+x.opp+"</td><td>"+x.where+"</td><td>"+(x.result||"–")+"</td></tr>";}
+ document.getElementById("tmatch").innerHTML=m;}
+function buildTable(){var h="<tr><th>#</th><th>Tým</th><th>Z</th><th>V</th><th>R</th><th>P</th><th>Skóre</th><th>Body</th></tr>";
+ for(var i=0;i<TABLE.length;i++){var t=TABLE[i];h+="<tr"+(t.me?' class="hl"':"")+"><td>"+(i+1)+"</td><td>"+t.team+"</td><td>"+t.p+"</td><td>"+t.w+"</td><td>"+t.d+"</td><td>"+t.l+"</td><td>"+t.score+"</td><td>"+t.pts+"</td></tr>";}
+ document.getElementById("ttable").innerHTML=h;document.getElementById("tupd").innerHTML=TABLE_UPDATED;}
+function wIcon(c){if(c===0)return"☀️";if(c<=2)return"🌤️";if(c===3)return"☁️";if(c===45||c===48)return"🌫️";if(c>=51&&c<=67)return"🌧️";if(c>=71&&c<=77)return"❄️";if(c>=80&&c<=82)return"🌦️";if(c>=85&&c<=86)return"❄️";if(c>=95)return"⛈️";return"🌡️";}
+function loadWeather(){
+ var url="https://api.open-meteo.com/v1/forecast?latitude="+CONFIG.lat+"&longitude="+CONFIG.lon+"&current=temperature_2m,weather_code,wind_speed_10m,wind_gusts_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FPrague&forecast_days=5";
+ var x=new XMLHttpRequest();x.open("GET",url,true);
+ x.onreadystatechange=function(){if(x.readyState!==4)return;
+  if(x.status!==200){document.getElementById("wnow").innerHTML="Počasí se nepodařilo načíst";return;}
+  var d=JSON.parse(x.responseText);var c=d.current;
+  document.getElementById("wnow").innerHTML='<div class="big">'+wIcon(c.weather_code)+" "+Math.round(c.temperature_2m)+' °C</div><div class="small">vítr '+Math.round(c.wind_speed_10m)+" km/h, nárazy "+Math.round(c.wind_gusts_10m)+" km/h</div><p></p>";
+  var dn=["Ne","Po","Út","St","Čt","Pá","So"];var h="";
+  for(var i=0;i<d.daily.time.length;i++){var dt=new Date(d.daily.time[i]+"T12:00:00");
+   h+='<div class="card"><div>'+dn[dt.getDay()]+" "+dt.getDate()+'.</div><div class="ic">'+wIcon(d.daily.weather_code[i])+"</div><div>"+Math.round(d.daily.temperature_2m_max[i])+"° / "+Math.round(d.daily.temperature_2m_min[i])+'°</div><div class="small">'+d.daily.precipitation_sum[i]+" mm</div></div>";}
+  document.getElementById("wdays").innerHTML=h;document.getElementById("wnote").innerHTML="Data: Open-Meteo.com";};
+ x.send();}
+function show(i){cur=(i+slides.length)%slides.length;var dots="";
+ for(var k=0;k<slides.length;k++){document.getElementById(slides[k]).className="slide"+(k===cur?" on":"");dots+='<span class="dot'+(k===cur?" on":"")+'"></span>';}
+ document.getElementById("dots").innerHTML=dots;}
+function restart(){if(timer)clearInterval(timer);timer=setInterval(function(){show(cur+1);},CONFIG.secondsPerSlide*1000);}
+document.body.addEventListener("click",function(e){show(e.clientX<window.innerWidth/2?cur-1:cur+1);restart();});
+buildSchool();buildTrain();buildTable();tick();setInterval(tick,10000);
+loadWeather();setInterval(loadWeather,30*60*1000);
+show(0);restart();
+</script>
+</body>
+</html>
