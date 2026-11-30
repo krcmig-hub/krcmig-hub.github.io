@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""Stahuje tabulky a zapasy lig a uklada je do data.json (cte je nastenka)."""
+import json, os, re, sys, time
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+import requests
+from bs4 import BeautifulSoup
+
+PRAGUE = ZoneInfo("Europe/Prague")
+HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+           "Accept-Language": "cs,en;q=0.8"}
+OUT = "data.json"
+
+ESPN_LEAGUES = [("Premier League", "eng.1"), ("Serie A", "ita.1"), ("LaLiga", "esp.1"), ("Ligue 1", "fra.1")]
+CZ_LEAGUES = [("Chance Liga", "https://www.chanceliga.cz/tabulka"),
+              ("Chance národní liga", "https://www.chnliga.cz/tabulka")]
+ORDER = ["Chance Liga", "Chance národní liga", "Premier League", "Serie A", "LaLiga", "Ligue 1"]
+
+
+def log(*a):
+    print(*a, file=sys.stderr)
+
+
+def get(url, **kw):
+    last = None
+    for host in (url, url.replace("site.api.espn.com", "site.web.api.espn.com")):
+        try:
+            r = requests.get(host, headers=HEADERS, timeout=25, **kw)
+            if r.status_code == 200:
+                return r
+            last = "HTTP %s" % r.status_code
+        except Exception as e:
+            last = str(e)
+        time.sleep(2)
+    raise RuntimeError("%s: %s" % (url, last))
+
+
+# ---------- ESPN ----------
+def stat(entry, *names):
+    for s in entry.get("stats", []):
+        if s.get("name") in names:
+            v = s.get("value")
+            if v is None:
+                v = s.get("displayValue")
+            return v
+    return None
+
+
+def parse_espn_standings(data):
+    entries = []
+    def walk(node):
+        if isinstance(node, dict):
+            st = node.get("standings")
+            if isinstance(st, dict) and st.get("entries"):
+                entries.extend(st["entries"])
+            for v in node.values():
+                if isinstance(v, (dict, list)):
+                    walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+    walk(data)
+    rows = []
+    for e in entries:
+        pts = stat(e, "points")
+        gp = stat(e, "gamesPlayed")
+        gf = stat(e, "pointsFor")
+        ga = stat(e, "pointsAgainst")
+        rank = stat(e, "rank")
+        rows.append({"poz": int(rank) if rank is not None else None,
+                     "tym": e.get("team", {}).get("displayName", "?"),
+                     "z": int(gp or 0), "skore": "%d:%d" % (int(gf or 0), int(ga or 0)),
+                     "b": int(pts or 0)})
+    if all(r["poz"] is not None for r in rows):
+        rows.sort(key=lambda r: r["poz"])
+    else:
+        rows.sort(key=lambda r: (-r["b"]))
+        for i, r in enumerate(rows, 1):
+            r["poz"] = i
+    return rows
+
+
+def parse_espn_events(data, now):
+    done, future = [], []
+    for ev in data.get("events", []):
+        try:
+            comp = ev["competitions"][0]
+            home = [c for c in comp["competitors"] if c.get("homeAway") == "home"][0]
+            away = [c for c in comp["competitors"] if c.get("homeAway") == "away"][0]
+            dt = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(PRAGUE)
+            finished = bool(ev.get("status", {}).get("type", {}).get("completed"))
+            hn, an = home["team"]["displayName"], away["team"]["displayName"]
+            if finished:
+                done.append((dt, {"d": hn, "s": "%s:%s" % (home.get("score", "?"), away.get("score", "?")), "h": an}))
+            elif dt >= now - timedelta(hours=3):
+                future.append((dt, {"d": "%d. %d. %s" % (dt.day, dt.month, dt.strftime("%H:%M")), "h": "%s – %s" % (hn, an)}))
+        except Exception:
+            continue
+    done.sort(key=lambda x: x[0], reverse=True)
+    future.sort(key=lambda x: x[0])
+    return [x[1] for x in done[:3]], [x[1] for x in future[:3]]
+
+
+def fetch_espn(name, code):
+    now = datetime.now(PRAGUE)
+    base = "https://site.api.espn.com/apis"
+    table = parse_espn_standings(get("%s/v2/sports/soccer/%s/standings" % (base, code)).json())
+    if not table:
+        raise RuntimeError("prazdna tabulka")
+    results, upcoming = [], []
+    months = {now.strftime("%Y%m"), (now + timedelta(days=30)).strftime("%Y%m"), (now - timedelta(days=30)).strftime("%Y%m")}
+    events = {"events": []}
+    for m in sorted(months):
+        try:
+            d = get("%s/site/v2/sports/soccer/%s/scoreboard" % (base, code), params={"dates": m, "limit": 300}).json()
+            events["events"].extend(d.get("events", []))
+        except Exception as e:
+            log("  zapasy %s %s selhaly: %s" % (name, m, e))
+    results, upcoming = parse_espn_events(events, now)
+    return {"nazev": name, "tabulka": table, "vysledky": results, "zapasy": upcoming}
+
+
+# ---------- ceske ligy ----------
+def clean(t):
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def season_ok(text):
+    years = [int(a) for a, b in re.findall(r"(20\d\d)\s*/\s*(20\d\d|\d\d)", text)]
+    return (not years) or max(years) >= datetime.now(PRAGUE).year - (0 if datetime.now(PRAGUE).month >= 7 else 1)
+
+
+def parse_cz_table(html):
+    soup = BeautifulSoup(html, "html.parser")
+    for tbl in soup.find_all("table"):
+        head = [clean(c.get_text()) for c in tbl.find_all("tr")[0].find_all(["th", "td"])] if tbl.find("tr") else []
+        if "Klub" in head and "B" in head:
+            idx = {h: i for i, h in enumerate(head)}
+            rows = []
+            for tr in tbl.find_all("tr")[1:]:
+                tds = [clean(c.get_text(" ")) for c in tr.find_all(["td", "th"])]
+                if len(tds) < len(head):
+                    continue
+                try:
+                    gf = re.sub(r"\D", "", tds[idx["G+"]]) if "G+" in idx else "0"
+                    ga = re.sub(r"\D", "", tds[idx["G-"]]) if "G-" in idx else "0"
+                    rows.append({"poz": int(re.sub(r"\D", "", tds[0]) or len(rows) + 1),
+                                 "tym": tds[idx["Klub"]], "z": int(tds[idx["Z"]]),
+                                 "skore": "%s:%s" % (gf, ga), "b": int(tds[idx["B"]])})
+                except Exception:
+                    continue
+            if rows:
+                return rows
+    return []
+
+
+def fetch_cz(name, url):
+    r = get(url)
+    r.encoding = r.apparent_encoding or "utf-8"
+    if not season_ok(r.text):
+        raise RuntimeError("stranka ukazuje starou sezonu")
+    table = parse_cz_table(r.text)
+    if not table:
+        raise RuntimeError("tabulka v kodu stranky nenalezena (nacita se asi skriptem)")
+    return {"nazev": name, "tabulka": table, "vysledky": [], "zapasy": []}
+
+
+def main():
+    old = {}
+    if os.path.exists(OUT):
+        try:
+            for l in json.load(open(OUT, encoding="utf-8")).get("ligy", []):
+                old[l["nazev"]] = l
+        except Exception:
+            pass
+    new = {}
+    jobs = [(n, lambda n=n, u=u: fetch_cz(n, u)) for n, u in CZ_LEAGUES] + \
+           [(n, lambda n=n, c=c: fetch_espn(n, c)) for n, c in ESPN_LEAGUES]
+    for name, fn in jobs:
+        try:
+            new[name] = fn()
+            log("OK    ", name, "(%d tymu)" % len(new[name]["tabulka"]))
+        except Exception as e:
+            log("CHYBA ", name, "-", e)
+            if name in old:
+                new[name] = old[name]
+                log("       pouzita predchozi data")
+    ligy = [new[n] for n in ORDER if n in new]
+    if not ligy:
+        log("Zadna data, data.json nemenim")
+        return 0
+    prev = None
+    if os.path.exists(OUT):
+        try:
+            prev = json.load(open(OUT, encoding="utf-8"))
+        except Exception:
+            pass
+    if prev and prev.get("ligy") == ligy:
+        log("Beze zmeny")
+        return 0
+    json.dump({"updated": datetime.now(PRAGUE).strftime("%Y-%m-%d %H:%M"), "ligy": ligy},
+              open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log("Ulozeno", OUT)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
