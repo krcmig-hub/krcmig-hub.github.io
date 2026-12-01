@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 08:20",
+ "updated": "2026-12-01 22:57",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -335,23 +335,23 @@
     },
     {
      "poz": 14,
+     "tym": "Coventry City",
+     "z": 13,
+     "skore": "15:24",
+     "b": 15
+    },
+    {
+     "poz": 15,
      "tym": "Nottingham Forest",
      "z": 12,
      "skore": "12:17",
      "b": 12
     },
     {
-     "poz": 15,
-     "tym": "Ipswich Town",
-     "z": 12,
-     "skore": "17:24",
-     "b": 12
-    },
-    {
      "poz": 16,
-     "tym": "Coventry City",
-     "z": 12,
-     "skore": "13:24",
+     "tym": "Ipswich Town",
+     "z": 13,
+     "skore": "17:26",
      "b": 12
     },
     {
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Coventry City",
+     "s": "2:0",
+     "h": "Ipswich Town"
+    },
+    {
      "d": "Arsenal",
      "s": "2:2",
      "h": "Manchester City"
@@ -393,18 +398,9 @@
      "d": "Brighton & Hove Albion",
      "s": "0:1",
      "h": "Newcastle United"
-    },
-    {
-     "d": "Crystal Palace",
-     "s": "2:3",
-     "h": "Hull City"
     }
    ],
    "zapasy": [
-    {
-     "d": "1. 12. 21:00",
-     "h": "Coventry City – Ipswich Town"
-    },
     {
      "d": "2. 12. 20:30",
      "h": "Chelsea – Crystal Palace"
@@ -412,6 +408,10 @@
     {
      "d": "2. 12. 20:30",
      "h": "Hull City – Nottingham Forest"
+    },
+    {
+     "d": "2. 12. 20:30",
+     "h": "Liverpool – Sunderland"
     }
    ]
   },
