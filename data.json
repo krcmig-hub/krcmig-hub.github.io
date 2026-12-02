@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 22:57",
+ "updated": "2026-12-02 20:00",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -13,17 +13,17 @@
     },
     {
      "poz": 2,
+     "tym": "FC Slovan Liberec",
+     "z": 16,
+     "skore": "24:12",
+     "b": 33
+    },
+    {
+     "poz": 3,
      "tym": "FK Mladá Boleslav",
      "z": 16,
      "skore": "26:17",
      "b": 31
-    },
-    {
-     "poz": 3,
-     "tym": "FC Slovan Liberec",
-     "z": 15,
-     "skore": "21:11",
-     "b": 30
     },
     {
      "poz": 4,
@@ -98,8 +98,8 @@
     {
      "poz": 14,
      "tym": "FC Baník Ostrava",
-     "z": 15,
-     "skore": "13:28",
+     "z": 16,
+     "skore": "14:31",
      "b": 14
     },
     {
