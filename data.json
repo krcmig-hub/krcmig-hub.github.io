@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 20:00",
+ "updated": "2026-12-02 22:59",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -252,22 +252,22 @@
     {
      "poz": 2,
      "tym": "Manchester City",
-     "z": 12,
-     "skore": "24:16",
-     "b": 23
+     "z": 13,
+     "skore": "26:16",
+     "b": 26
     },
     {
      "poz": 3,
-     "tym": "Brighton & Hove Albion",
-     "z": 12,
-     "skore": "26:10",
-     "b": 22
+     "tym": "Liverpool",
+     "z": 13,
+     "skore": "21:12",
+     "b": 25
     },
     {
      "poz": 4,
-     "tym": "Liverpool",
+     "tym": "Brighton & Hove Albion",
      "z": 12,
-     "skore": "19:11",
+     "skore": "26:10",
      "b": 22
     },
     {
@@ -287,37 +287,37 @@
     {
      "poz": 7,
      "tym": "Leeds United",
-     "z": 12,
-     "skore": "17:9",
+     "z": 13,
+     "skore": "17:11",
      "b": 20
     },
     {
      "poz": 8,
+     "tym": "Chelsea",
+     "z": 13,
+     "skore": "24:24",
+     "b": 19
+    },
+    {
+     "poz": 9,
+     "tym": "Hull City",
+     "z": 13,
+     "skore": "17:14",
+     "b": 18
+    },
+    {
+     "poz": 10,
      "tym": "Tottenham Hotspur",
      "z": 12,
      "skore": "14:11",
      "b": 18
     },
     {
-     "poz": 9,
-     "tym": "Hull City",
-     "z": 12,
-     "skore": "16:13",
-     "b": 17
-    },
-    {
-     "poz": 10,
+     "poz": 11,
      "tym": "Everton",
      "z": 12,
      "skore": "13:15",
      "b": 17
-    },
-    {
-     "poz": 11,
-     "tym": "Chelsea",
-     "z": 12,
-     "skore": "22:23",
-     "b": 16
     },
     {
      "poz": 12,
@@ -343,9 +343,9 @@
     {
      "poz": 15,
      "tym": "Nottingham Forest",
-     "z": 12,
-     "skore": "12:17",
-     "b": 12
+     "z": 13,
+     "skore": "13:18",
+     "b": 13
     },
     {
      "poz": 16,
@@ -364,8 +364,8 @@
     {
      "poz": 18,
      "tym": "Sunderland",
-     "z": 12,
-     "skore": "8:19",
+     "z": 13,
+     "skore": "9:21",
      "b": 9
     },
     {
@@ -378,40 +378,40 @@
     {
      "poz": 20,
      "tym": "Crystal Palace",
-     "z": 12,
-     "skore": "14:30",
+     "z": 13,
+     "skore": "15:32",
      "b": 7
     }
    ],
    "vysledky": [
     {
-     "d": "Coventry City",
-     "s": "2:0",
-     "h": "Ipswich Town"
+     "d": "Chelsea",
+     "s": "2:1",
+     "h": "Crystal Palace"
     },
     {
-     "d": "Arsenal",
-     "s": "2:2",
-     "h": "Manchester City"
+     "d": "Hull City",
+     "s": "1:1",
+     "h": "Nottingham Forest"
     },
     {
-     "d": "Brighton & Hove Albion",
-     "s": "0:1",
-     "h": "Newcastle United"
+     "d": "Liverpool",
+     "s": "2:1",
+     "h": "Sunderland"
     }
    ],
    "zapasy": [
     {
-     "d": "2. 12. 20:30",
-     "h": "Chelsea – Crystal Palace"
+     "d": "2. 12. 21:15",
+     "h": "AFC Bournemouth – Brighton & Hove Albion"
     },
     {
-     "d": "2. 12. 20:30",
-     "h": "Hull City – Nottingham Forest"
+     "d": "2. 12. 21:15",
+     "h": "Aston Villa – Everton"
     },
     {
-     "d": "2. 12. 20:30",
-     "h": "Liverpool – Sunderland"
+     "d": "2. 12. 21:15",
+     "h": "Brentford – Arsenal"
     }
    ]
   },
@@ -603,17 +603,17 @@
     },
     {
      "poz": 2,
+     "tym": "Real Madrid",
+     "z": 15,
+     "skore": "38:13",
+     "b": 36
+    },
+    {
+     "poz": 3,
      "tym": "Atlético Madrid",
      "z": 14,
      "skore": "29:12",
      "b": 34
-    },
-    {
-     "poz": 3,
-     "tym": "Real Madrid",
-     "z": 14,
-     "skore": "34:13",
-     "b": 33
     },
     {
      "poz": 4,
@@ -632,8 +632,8 @@
     {
      "poz": 6,
      "tym": "Real Sociedad",
-     "z": 14,
-     "skore": "25:27",
+     "z": 15,
+     "skore": "25:31",
      "b": 22
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Real Sociedad",
+     "s": "0:4",
+     "h": "Real Madrid"
+    },
+    {
      "d": "Espanyol",
      "s": "0:0",
      "h": "Getafe"
@@ -745,18 +750,9 @@
      "d": "Real Sociedad",
      "s": "2:4",
      "h": "Sevilla"
-    },
-    {
-     "d": "Celta Vigo",
-     "s": "1:2",
-     "h": "Villarreal"
     }
    ],
    "zapasy": [
-    {
-     "d": "2. 12. 19:00",
-     "h": "Real Sociedad – Real Madrid"
-    },
     {
      "d": "2. 12. 21:30",
      "h": "Barcelona – Atlético Madrid"
@@ -764,6 +760,10 @@
     {
      "d": "4. 12. 21:00",
      "h": "Alavés – Espanyol"
+    },
+    {
+     "d": "5. 12. 14:00",
+     "h": "Racing Santander – Deportivo"
     }
    ]
   },
