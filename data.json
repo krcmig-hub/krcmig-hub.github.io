@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 08:28",
+ "updated": "2026-12-03 22:55",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -293,30 +293,30 @@
     },
     {
      "poz": 8,
+     "tym": "Tottenham Hotspur",
+     "z": 13,
+     "skore": "15:12",
+     "b": 19
+    },
+    {
+     "poz": 9,
      "tym": "Chelsea",
      "z": 13,
      "skore": "24:24",
      "b": 19
     },
     {
-     "poz": 9,
+     "poz": 10,
      "tym": "Newcastle United",
      "z": 13,
      "skore": "18:19",
      "b": 19
     },
     {
-     "poz": 10,
+     "poz": 11,
      "tym": "Hull City",
      "z": 13,
      "skore": "17:14",
-     "b": 18
-    },
-    {
-     "poz": 11,
-     "tym": "Tottenham Hotspur",
-     "z": 12,
-     "skore": "14:11",
      "b": 18
     },
     {
@@ -349,17 +349,17 @@
     },
     {
      "poz": 16,
-     "tym": "Ipswich Town",
+     "tym": "Fulham",
      "z": 13,
-     "skore": "17:26",
+     "skore": "13:16",
      "b": 12
     },
     {
      "poz": 17,
-     "tym": "Fulham",
-     "z": 12,
-     "skore": "12:15",
-     "b": 11
+     "tym": "Ipswich Town",
+     "z": 13,
+     "skore": "17:26",
+     "b": 12
     },
     {
      "poz": 18,
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Tottenham Hotspur",
+     "s": "1:1",
+     "h": "Fulham"
+    },
+    {
      "d": "AFC Bournemouth",
      "s": "0:0",
      "h": "Brighton & Hove Albion"
@@ -393,18 +398,9 @@
      "d": "Aston Villa",
      "s": "2:1",
      "h": "Everton"
-    },
-    {
-     "d": "Brentford",
-     "s": "1:1",
-     "h": "Arsenal"
     }
    ],
    "zapasy": [
-    {
-     "d": "3. 12. 21:00",
-     "h": "Tottenham Hotspur – Fulham"
-    },
     {
      "d": "5. 12. 13:30",
      "h": "Chelsea – Liverpool"
@@ -412,6 +408,10 @@
     {
      "d": "5. 12. 16:00",
      "h": "AFC Bournemouth – Hull City"
+    },
+    {
+     "d": "5. 12. 16:00",
+     "h": "Aston Villa – Crystal Palace"
     }
    ]
   },
