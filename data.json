@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 19:01",
+ "updated": "2026-12-05 07:02",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -428,8 +428,8 @@
     {
      "poz": 2,
      "tym": "AS Roma",
-     "z": 13,
-     "skore": "40:11",
+     "z": 14,
+     "skore": "40:12",
      "b": 33
     },
     {
@@ -462,23 +462,23 @@
     },
     {
      "poz": 7,
+     "tym": "Bologna",
+     "z": 14,
+     "skore": "18:15",
+     "b": 22
+    },
+    {
+     "poz": 8,
      "tym": "Juventus",
      "z": 13,
      "skore": "19:15",
      "b": 21
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "Napoli",
      "z": 13,
      "skore": "19:14",
-     "b": 19
-    },
-    {
-     "poz": 9,
-     "tym": "Bologna",
-     "z": 13,
-     "skore": "17:15",
      "b": 19
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Bologna",
+     "s": "1:0",
+     "h": "AS Roma"
+    },
+    {
      "d": "Cagliari",
      "s": "0:1",
      "h": "AC Milan"
@@ -569,18 +574,9 @@
      "d": "Lecce",
      "s": "1:2",
      "h": "Atalanta"
-    },
-    {
-     "d": "Como",
-     "s": "3:0",
-     "h": "Juventus"
     }
    ],
    "zapasy": [
-    {
-     "d": "4. 12. 20:45",
-     "h": "Bologna – AS Roma"
-    },
     {
      "d": "5. 12. 15:00",
      "h": "Monza – Como"
@@ -588,6 +584,10 @@
     {
      "d": "5. 12. 18:00",
      "h": "Frosinone – Internazionale"
+    },
+    {
+     "d": "5. 12. 20:45",
+     "h": "Napoli – Lecce"
     }
    ]
   },
@@ -638,23 +638,23 @@
     },
     {
      "poz": 7,
+     "tym": "Alavés",
+     "z": 15,
+     "skore": "22:21",
+     "b": 20
+    },
+    {
+     "poz": 8,
      "tym": "Racing Santander",
      "z": 14,
      "skore": "23:33",
      "b": 20
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "Athletic Club",
      "z": 13,
      "skore": "19:15",
-     "b": 19
-    },
-    {
-     "poz": 9,
-     "tym": "Alavés",
-     "z": 14,
-     "skore": "20:19",
      "b": 19
     },
     {
@@ -667,9 +667,9 @@
     {
      "poz": 11,
      "tym": "Espanyol",
-     "z": 14,
-     "skore": "14:14",
-     "b": 16
+     "z": 15,
+     "skore": "16:16",
+     "b": 17
     },
     {
      "poz": 12,
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Alavés",
+     "s": "2:2",
+     "h": "Espanyol"
+    },
+    {
      "d": "Barcelona",
      "s": "2:1",
      "h": "Atlético Madrid"
@@ -745,18 +750,9 @@
      "d": "Real Sociedad",
      "s": "0:4",
      "h": "Real Madrid"
-    },
-    {
-     "d": "Espanyol",
-     "s": "0:0",
-     "h": "Getafe"
     }
    ],
    "zapasy": [
-    {
-     "d": "4. 12. 21:00",
-     "h": "Alavés – Espanyol"
-    },
     {
      "d": "5. 12. 14:00",
      "h": "Racing Santander – Deportivo"
@@ -764,6 +760,10 @@
     {
      "d": "5. 12. 16:15",
      "h": "Rayo Vallecano – Levante"
+    },
+    {
+     "d": "5. 12. 18:30",
+     "h": "Villarreal – Real Sociedad"
     }
    ]
   },
@@ -773,9 +773,9 @@
     {
      "poz": 1,
      "tym": "Paris Saint-Germain",
-     "z": 12,
-     "skore": "27:12",
-     "b": 29
+     "z": 13,
+     "skore": "29:12",
+     "b": 32
     },
     {
      "poz": 2,
@@ -836,8 +836,8 @@
     {
      "poz": 10,
      "tym": "Toulouse",
-     "z": 12,
-     "skore": "19:17",
+     "z": 13,
+     "skore": "19:19",
      "b": 17
     },
     {
@@ -899,6 +899,11 @@
    ],
    "vysledky": [
     {
+     "d": "Toulouse",
+     "s": "0:2",
+     "h": "Paris Saint-Germain"
+    },
+    {
      "d": "Lyon",
      "s": "1:3",
      "h": "AS Monaco"
@@ -907,18 +912,9 @@
      "d": "Toulouse",
      "s": "3:2",
      "h": "Stade Rennais"
-    },
-    {
-     "d": "AJ Auxerre",
-     "s": "0:2",
-     "h": "Marseille"
     }
    ],
    "zapasy": [
-    {
-     "d": "4. 12. 20:45",
-     "h": "Toulouse – Paris Saint-Germain"
-    },
     {
      "d": "5. 12. 17:15",
      "h": "Lille – AJ Auxerre"
@@ -926,6 +922,10 @@
     {
      "d": "5. 12. 20:45",
      "h": "AS Monaco – Angers"
+    },
+    {
+     "d": "5. 12. 20:45",
+     "h": "Lens – Le Havre AC"
     }
    ]
   }
