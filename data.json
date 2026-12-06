@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 15:05",
+ "updated": "2026-12-06 18:49",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -34,38 +34,38 @@
     },
     {
      "poz": 5,
+     "tym": "FC Viktoria Plzeň",
+     "z": 17,
+     "skore": "34:25",
+     "b": 27
+    },
+    {
+     "poz": 6,
      "tym": "SK Sigma Olomouc",
      "z": 17,
      "skore": "27:25",
      "b": 27
     },
     {
-     "poz": 6,
+     "poz": 7,
      "tym": "FK Jablonec",
      "z": 17,
      "skore": "20:22",
      "b": 27
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "Bohemians Praha 1905",
      "z": 17,
      "skore": "22:19",
      "b": 26
     },
     {
-     "poz": 8,
-     "tym": "FK Teplice",
-     "z": 16,
-     "skore": "26:25",
-     "b": 25
-    },
-    {
      "poz": 9,
-     "tym": "FC Viktoria Plzeň",
-     "z": 16,
-     "skore": "31:23",
-     "b": 24
+     "tym": "FK Teplice",
+     "z": 17,
+     "skore": "28:28",
+     "b": 25
     },
     {
      "poz": 10,
@@ -314,24 +314,24 @@
     },
     {
      "poz": 11,
-     "tym": "Newcastle United",
-     "z": 13,
-     "skore": "18:19",
-     "b": 19
-    },
-    {
-     "poz": 12,
      "tym": "Aston Villa",
      "z": 14,
      "skore": "21:23",
      "b": 19
     },
     {
+     "poz": 12,
+     "tym": "Newcastle United",
+     "z": 14,
+     "skore": "18:20",
+     "b": 19
+    },
+    {
      "poz": 13,
      "tym": "Everton",
-     "z": 13,
-     "skore": "14:17",
-     "b": 17
+     "z": 14,
+     "skore": "16:19",
+     "b": 18
     },
     {
      "poz": 14,
@@ -350,9 +350,9 @@
     {
      "poz": 16,
      "tym": "Fulham",
-     "z": 13,
-     "skore": "13:16",
-     "b": 12
+     "z": 14,
+     "skore": "15:18",
+     "b": 13
     },
     {
      "poz": 17,
@@ -363,17 +363,17 @@
     },
     {
      "poz": 18,
+     "tym": "Sunderland",
+     "z": 14,
+     "skore": "10:21",
+     "b": 12
+    },
+    {
+     "poz": 19,
      "tym": "Manchester United",
      "z": 14,
      "skore": "18:30",
      "b": 11
-    },
-    {
-     "poz": 19,
-     "tym": "Sunderland",
-     "z": 13,
-     "skore": "9:21",
-     "b": 9
     },
     {
      "poz": 20,
@@ -385,33 +385,33 @@
    ],
    "vysledky": [
     {
+     "d": "Everton",
+     "s": "2:2",
+     "h": "Fulham"
+    },
+    {
+     "d": "Newcastle United",
+     "s": "0:1",
+     "h": "Sunderland"
+    },
+    {
      "d": "Brentford",
      "s": "1:1",
      "h": "Manchester City"
-    },
-    {
-     "d": "Nottingham Forest",
-     "s": "0:0",
-     "h": "Brighton & Hove Albion"
-    },
-    {
-     "d": "Manchester United",
-     "s": "3:1",
-     "h": "Coventry City"
     }
    ],
    "zapasy": [
     {
-     "d": "6. 12. 15:00",
-     "h": "Everton – Fulham"
-    },
-    {
-     "d": "6. 12. 15:00",
-     "h": "Newcastle United – Sunderland"
-    },
-    {
      "d": "6. 12. 17:30",
      "h": "Tottenham Hotspur – Arsenal"
+    },
+    {
+     "d": "12. 12. 16:00",
+     "h": "Fulham – Brentford"
+    },
+    {
+     "d": "12. 12. 16:00",
+     "h": "Ipswich Town – Newcastle United"
     }
    ]
   },
@@ -421,9 +421,9 @@
     {
      "poz": 1,
      "tym": "Lazio",
-     "z": 13,
-     "skore": "30:10",
-     "b": 35
+     "z": 14,
+     "skore": "32:12",
+     "b": 36
     },
     {
      "poz": 2,
@@ -484,9 +484,9 @@
     {
      "poz": 10,
      "tym": "Atalanta",
-     "z": 13,
-     "skore": "23:25",
-     "b": 18
+     "z": 14,
+     "skore": "25:27",
+     "b": 19
     },
     {
      "poz": 11,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lazio",
+     "s": "2:2",
+     "h": "Atalanta"
+    },
+    {
      "d": "Genoa",
      "s": "2:2",
      "h": "Torino"
@@ -569,18 +574,9 @@
      "d": "Napoli",
      "s": "0:1",
      "h": "Lecce"
-    },
-    {
-     "d": "Frosinone",
-     "s": "4:4",
-     "h": "Internazionale"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 15:00",
-     "h": "Lazio – Atalanta"
-    },
     {
      "d": "6. 12. 18:00",
      "h": "Juventus – Udinese"
@@ -588,6 +584,10 @@
     {
      "d": "6. 12. 20:45",
      "h": "AC Milan – Parma"
+    },
+    {
+     "d": "7. 12. 18:30",
+     "h": "Venezia – Sassuolo"
     }
    ]
   },
@@ -604,9 +604,9 @@
     {
      "poz": 2,
      "tym": "Real Madrid",
-     "z": 15,
-     "skore": "38:13",
-     "b": 36
+     "z": 16,
+     "skore": "39:14",
+     "b": 37
     },
     {
      "poz": 3,
@@ -645,52 +645,52 @@
     },
     {
      "poz": 8,
+     "tym": "Athletic Club",
+     "z": 14,
+     "skore": "20:16",
+     "b": 20
+    },
+    {
+     "poz": 9,
      "tym": "Alavés",
      "z": 15,
      "skore": "22:21",
      "b": 20
     },
     {
-     "poz": 9,
+     "poz": 10,
      "tym": "Racing Santander",
      "z": 15,
      "skore": "24:35",
      "b": 20
     },
     {
-     "poz": 10,
-     "tym": "Athletic Club",
-     "z": 13,
-     "skore": "19:15",
+     "poz": 11,
+     "tym": "Osasuna",
+     "z": 15,
+     "skore": "16:24",
      "b": 19
     },
     {
-     "poz": 11,
+     "poz": 12,
      "tym": "Deportivo",
      "z": 15,
      "skore": "19:23",
      "b": 18
     },
     {
-     "poz": 12,
+     "poz": 13,
      "tym": "Rayo Vallecano",
      "z": 14,
      "skore": "18:23",
      "b": 18
     },
     {
-     "poz": 13,
+     "poz": 14,
      "tym": "Espanyol",
      "z": 15,
      "skore": "16:16",
      "b": 17
-    },
-    {
-     "poz": 14,
-     "tym": "Osasuna",
-     "z": 14,
-     "skore": "14:24",
-     "b": 16
     },
     {
      "poz": 15,
@@ -723,8 +723,8 @@
     {
      "poz": 19,
      "tym": "Elche",
-     "z": 14,
-     "skore": "17:24",
+     "z": 15,
+     "skore": "17:26",
      "b": 11
     },
     {
@@ -737,33 +737,33 @@
    ],
    "vysledky": [
     {
+     "d": "Athletic Club",
+     "s": "1:1",
+     "h": "Real Madrid"
+    },
+    {
+     "d": "Osasuna",
+     "s": "2:0",
+     "h": "Elche"
+    },
+    {
      "d": "Barcelona",
      "s": "4:1",
      "h": "Celta Vigo"
-    },
-    {
-     "d": "Villarreal",
-     "s": "3:1",
-     "h": "Real Sociedad"
-    },
-    {
-     "d": "Rayo Vallecano",
-     "s": "2:1",
-     "h": "Levante"
     }
    ],
    "zapasy": [
     {
-     "d": "6. 12. 14:00",
-     "h": "Osasuna – Elche"
-    },
-    {
-     "d": "6. 12. 16:15",
-     "h": "Athletic Club – Real Madrid"
-    },
-    {
      "d": "6. 12. 18:30",
      "h": "Getafe – Valencia"
+    },
+    {
+     "d": "6. 12. 21:00",
+     "h": "Atlético Madrid – Real Betis"
+    },
+    {
+     "d": "7. 12. 21:00",
+     "h": "Sevilla – Málaga"
     }
    ]
   },
@@ -786,44 +786,44 @@
     },
     {
      "poz": 3,
+     "tym": "Lyon",
+     "z": 13,
+     "skore": "19:13",
+     "b": 23
+    },
+    {
+     "poz": 4,
      "tym": "AS Monaco",
      "z": 13,
      "skore": "19:14",
      "b": 23
     },
     {
-     "poz": 4,
+     "poz": 5,
      "tym": "Lille",
      "z": 13,
      "skore": "16:11",
      "b": 22
     },
     {
-     "poz": 5,
+     "poz": 6,
      "tym": "Marseille",
      "z": 12,
      "skore": "26:17",
      "b": 21
     },
     {
-     "poz": 6,
+     "poz": 7,
      "tym": "Brest",
      "z": 12,
      "skore": "20:12",
      "b": 21
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "Nice",
      "z": 12,
      "skore": "21:16",
-     "b": 20
-    },
-    {
-     "poz": 8,
-     "tym": "Lyon",
-     "z": 12,
-     "skore": "17:12",
      "b": 20
     },
     {
@@ -878,8 +878,8 @@
     {
      "poz": 16,
      "tym": "Troyes",
-     "z": 12,
-     "skore": "11:22",
+     "z": 13,
+     "skore": "12:24",
      "b": 11
     },
     {
@@ -899,6 +899,11 @@
    ],
    "vysledky": [
     {
+     "d": "Troyes",
+     "s": "1:2",
+     "h": "Lyon"
+    },
+    {
      "d": "AS Monaco",
      "s": "2:1",
      "h": "Angers"
@@ -907,18 +912,9 @@
      "d": "Lens",
      "s": "0:1",
      "h": "Le Havre AC"
-    },
-    {
-     "d": "Paris FC",
-     "s": "0:0",
-     "h": "Le Mans"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 15:00",
-     "h": "Troyes – Lyon"
-    },
     {
      "d": "6. 12. 17:15",
      "h": "Stade Rennais – Brest"
@@ -926,6 +922,10 @@
     {
      "d": "6. 12. 20:45",
      "h": "Marseille – Nice"
+    },
+    {
+     "d": "11. 12. 20:45",
+     "h": "AJ Auxerre – Toulouse"
     }
    ]
   }
