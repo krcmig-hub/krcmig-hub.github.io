@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 18:49",
+ "updated": "2026-12-06 21:53",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -76,16 +76,16 @@
     },
     {
      "poz": 11,
-     "tym": "FK Pardubice",
+     "tym": "FC Hradec Králové",
      "z": 17,
-     "skore": "20:23",
-     "b": 18
+     "skore": "21:24",
+     "b": 21
     },
     {
      "poz": 12,
-     "tym": "FC Hradec Králové",
-     "z": 16,
-     "skore": "20:24",
+     "tym": "FK Pardubice",
+     "z": 17,
+     "skore": "20:23",
      "b": 18
     },
     {
@@ -98,8 +98,8 @@
     {
      "poz": 14,
      "tym": "FC Baník Ostrava",
-     "z": 16,
-     "skore": "14:31",
+     "z": 17,
+     "skore": "14:32",
      "b": 14
     },
     {
@@ -245,9 +245,9 @@
     {
      "poz": 1,
      "tym": "Arsenal",
-     "z": 13,
-     "skore": "20:10",
-     "b": 30
+     "z": 14,
+     "skore": "21:11",
+     "b": 31
     },
     {
      "poz": 2,
@@ -308,9 +308,9 @@
     {
      "poz": 10,
      "tym": "Tottenham Hotspur",
-     "z": 13,
-     "skore": "15:12",
-     "b": 19
+     "z": 14,
+     "skore": "16:13",
+     "b": 20
     },
     {
      "poz": 11,
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Tottenham Hotspur",
+     "s": "1:1",
+     "h": "Arsenal"
+    },
+    {
      "d": "Everton",
      "s": "2:2",
      "h": "Fulham"
@@ -393,18 +398,9 @@
      "d": "Newcastle United",
      "s": "0:1",
      "h": "Sunderland"
-    },
-    {
-     "d": "Brentford",
-     "s": "1:1",
-     "h": "Manchester City"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 17:30",
-     "h": "Tottenham Hotspur – Arsenal"
-    },
     {
      "d": "12. 12. 16:00",
      "h": "Fulham – Brentford"
@@ -412,6 +408,10 @@
     {
      "d": "12. 12. 16:00",
      "h": "Ipswich Town – Newcastle United"
+    },
+    {
+     "d": "12. 12. 16:00",
+     "h": "Liverpool – Leeds United"
     }
    ]
   },
@@ -462,17 +462,17 @@
     },
     {
      "poz": 7,
+     "tym": "Juventus",
+     "z": 14,
+     "skore": "23:15",
+     "b": 24
+    },
+    {
+     "poz": 8,
      "tym": "Bologna",
      "z": 14,
      "skore": "18:15",
      "b": 22
-    },
-    {
-     "poz": 8,
-     "tym": "Juventus",
-     "z": 13,
-     "skore": "19:15",
-     "b": 21
     },
     {
      "poz": 9,
@@ -532,16 +532,16 @@
     },
     {
      "poz": 17,
-     "tym": "Udinese",
+     "tym": "Sassuolo",
      "z": 13,
-     "skore": "14:26",
+     "skore": "16:31",
      "b": 9
     },
     {
      "poz": 18,
-     "tym": "Sassuolo",
-     "z": 13,
-     "skore": "16:31",
+     "tym": "Udinese",
+     "z": 14,
+     "skore": "14:30",
      "b": 9
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Juventus",
+     "s": "4:0",
+     "h": "Udinese"
+    },
+    {
      "d": "Lazio",
      "s": "2:2",
      "h": "Atalanta"
@@ -569,18 +574,9 @@
      "d": "Genoa",
      "s": "2:2",
      "h": "Torino"
-    },
-    {
-     "d": "Napoli",
-     "s": "0:1",
-     "h": "Lecce"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 18:00",
-     "h": "Juventus – Udinese"
-    },
     {
      "d": "6. 12. 20:45",
      "h": "AC Milan – Parma"
@@ -588,6 +584,10 @@
     {
      "d": "7. 12. 18:30",
      "h": "Venezia – Sassuolo"
+    },
+    {
+     "d": "7. 12. 20:45",
+     "h": "Fiorentina – Cagliari"
     }
    ]
   },
@@ -694,23 +694,23 @@
     },
     {
      "poz": 15,
+     "tym": "Valencia",
+     "z": 15,
+     "skore": "13:21",
+     "b": 16
+    },
+    {
+     "poz": 16,
      "tym": "Celta Vigo",
      "z": 15,
      "skore": "13:18",
      "b": 13
     },
     {
-     "poz": 16,
-     "tym": "Valencia",
-     "z": 14,
-     "skore": "10:21",
-     "b": 13
-    },
-    {
      "poz": 17,
      "tym": "Getafe",
-     "z": 14,
-     "skore": "8:21",
+     "z": 15,
+     "skore": "8:24",
      "b": 13
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Getafe",
+     "s": "0:3",
+     "h": "Valencia"
+    },
+    {
      "d": "Athletic Club",
      "s": "1:1",
      "h": "Real Madrid"
@@ -745,18 +750,9 @@
      "d": "Osasuna",
      "s": "2:0",
      "h": "Elche"
-    },
-    {
-     "d": "Barcelona",
-     "s": "4:1",
-     "h": "Celta Vigo"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 18:30",
-     "h": "Getafe – Valencia"
-    },
     {
      "d": "6. 12. 21:00",
      "h": "Atlético Madrid – Real Betis"
@@ -764,6 +760,10 @@
     {
      "d": "7. 12. 21:00",
      "h": "Sevilla – Málaga"
+    },
+    {
+     "d": "9. 12. 20:00",
+     "h": "Rayo Vallecano – Athletic Club"
     }
    ]
   },
@@ -815,8 +815,8 @@
     {
      "poz": 7,
      "tym": "Brest",
-     "z": 12,
-     "skore": "20:12",
+     "z": 13,
+     "skore": "23:16",
      "b": 21
     },
     {
@@ -828,30 +828,30 @@
     },
     {
      "poz": 9,
+     "tym": "Stade Rennais",
+     "z": 13,
+     "skore": "28:28",
+     "b": 20
+    },
+    {
+     "poz": 10,
      "tym": "Lorient",
      "z": 13,
      "skore": "12:11",
      "b": 19
     },
     {
-     "poz": 10,
+     "poz": 11,
      "tym": "Lens",
      "z": 13,
      "skore": "23:19",
      "b": 17
     },
     {
-     "poz": 11,
+     "poz": 12,
      "tym": "Toulouse",
      "z": 13,
      "skore": "19:19",
-     "b": 17
-    },
-    {
-     "poz": 12,
-     "tym": "Stade Rennais",
-     "z": 12,
-     "skore": "24:25",
      "b": 17
     },
     {
@@ -899,6 +899,11 @@
    ],
    "vysledky": [
     {
+     "d": "Stade Rennais",
+     "s": "4:3",
+     "h": "Brest"
+    },
+    {
      "d": "Troyes",
      "s": "1:2",
      "h": "Lyon"
@@ -907,18 +912,9 @@
      "d": "AS Monaco",
      "s": "2:1",
      "h": "Angers"
-    },
-    {
-     "d": "Lens",
-     "s": "0:1",
-     "h": "Le Havre AC"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 17:15",
-     "h": "Stade Rennais – Brest"
-    },
     {
      "d": "6. 12. 20:45",
      "h": "Marseille – Nice"
@@ -926,6 +922,10 @@
     {
      "d": "11. 12. 20:45",
      "h": "AJ Auxerre – Toulouse"
+    },
+    {
+     "d": "12. 12. 17:15",
+     "h": "Paris Saint-Germain – Paris FC"
     }
    ]
   }
