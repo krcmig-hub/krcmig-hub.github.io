@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 07:00",
+ "updated": "2026-12-06 15:05",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -48,24 +48,24 @@
     },
     {
      "poz": 7,
+     "tym": "Bohemians Praha 1905",
+     "z": 17,
+     "skore": "22:19",
+     "b": 26
+    },
+    {
+     "poz": 8,
      "tym": "FK Teplice",
      "z": 16,
      "skore": "26:25",
      "b": 25
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "FC Viktoria Plzeň",
      "z": 16,
      "skore": "31:23",
      "b": 24
-    },
-    {
-     "poz": 9,
-     "tym": "Bohemians Praha 1905",
-     "z": 16,
-     "skore": "18:18",
-     "b": 23
     },
     {
      "poz": 10,
@@ -112,8 +112,8 @@
     {
      "poz": 16,
      "tym": "FC Zlín",
-     "z": 16,
-     "skore": "11:31",
+     "z": 17,
+     "skore": "12:35",
      "b": 3
     }
    ],
@@ -491,9 +491,9 @@
     {
      "poz": 11,
      "tym": "Genoa",
-     "z": 13,
-     "skore": "13:20",
-     "b": 16
+     "z": 14,
+     "skore": "15:22",
+     "b": 17
     },
     {
      "poz": 12,
@@ -505,9 +505,9 @@
     {
      "poz": 13,
      "tym": "Torino",
-     "z": 13,
-     "skore": "16:20",
-     "b": 14
+     "z": 14,
+     "skore": "18:22",
+     "b": 15
     },
     {
      "poz": 14,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Genoa",
+     "s": "2:2",
+     "h": "Torino"
+    },
+    {
      "d": "Napoli",
      "s": "0:1",
      "h": "Lecce"
@@ -569,18 +574,9 @@
      "d": "Frosinone",
      "s": "4:4",
      "h": "Internazionale"
-    },
-    {
-     "d": "Monza",
-     "s": "2:0",
-     "h": "Como"
     }
    ],
    "zapasy": [
-    {
-     "d": "6. 12. 12:30",
-     "h": "Genoa – Torino"
-    },
     {
      "d": "6. 12. 15:00",
      "h": "Lazio – Atalanta"
@@ -588,6 +584,10 @@
     {
      "d": "6. 12. 18:00",
      "h": "Juventus – Udinese"
+    },
+    {
+     "d": "6. 12. 20:45",
+     "h": "AC Milan – Parma"
     }
    ]
   },
