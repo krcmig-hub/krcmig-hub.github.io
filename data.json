@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 21:59",
+ "updated": "2026-12-08 07:04",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -498,8 +498,8 @@
     {
      "poz": 12,
      "tym": "Cagliari",
-     "z": 13,
-     "skore": "10:18",
+     "z": 14,
+     "skore": "11:21",
      "b": 16
     },
     {
@@ -525,17 +525,17 @@
     },
     {
      "poz": 16,
+     "tym": "Fiorentina",
+     "z": 14,
+     "skore": "20:30",
+     "b": 12
+    },
+    {
+     "poz": 17,
      "tym": "Venezia",
      "z": 14,
      "skore": "10:26",
      "b": 10
-    },
-    {
-     "poz": 17,
-     "tym": "Fiorentina",
-     "z": 13,
-     "skore": "17:29",
-     "b": 9
     },
     {
      "poz": 18,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Fiorentina",
+     "s": "3:1",
+     "h": "Cagliari"
+    },
+    {
      "d": "Venezia",
      "s": "2:1",
      "h": "Sassuolo"
@@ -569,18 +574,9 @@
      "d": "AC Milan",
      "s": "1:0",
      "h": "Parma"
-    },
-    {
-     "d": "Juventus",
-     "s": "4:0",
-     "h": "Udinese"
     }
    ],
    "zapasy": [
-    {
-     "d": "7. 12. 20:45",
-     "h": "Fiorentina – Cagliari"
-    },
     {
      "d": "11. 12. 20:45",
      "h": "Udinese – Frosinone"
@@ -588,6 +584,10 @@
     {
      "d": "12. 12. 15:00",
      "h": "Cagliari – Venezia"
+    },
+    {
+     "d": "12. 12. 18:00",
+     "h": "Lecce – Sassuolo"
     }
    ]
   },
@@ -625,9 +625,9 @@
     {
      "poz": 5,
      "tym": "Sevilla",
-     "z": 14,
-     "skore": "22:22",
-     "b": 22
+     "z": 15,
+     "skore": "28:23",
+     "b": 25
     },
     {
      "poz": 6,
@@ -730,12 +730,17 @@
     {
      "poz": 20,
      "tym": "Málaga",
-     "z": 14,
-     "skore": "12:28",
+     "z": 15,
+     "skore": "13:34",
      "b": 5
     }
    ],
    "vysledky": [
+    {
+     "d": "Sevilla",
+     "s": "6:1",
+     "h": "Málaga"
+    },
     {
      "d": "Atlético Madrid",
      "s": "5:6",
@@ -745,18 +750,9 @@
      "d": "Getafe",
      "s": "0:3",
      "h": "Valencia"
-    },
-    {
-     "d": "Athletic Club",
-     "s": "1:1",
-     "h": "Real Madrid"
     }
    ],
    "zapasy": [
-    {
-     "d": "7. 12. 21:00",
-     "h": "Sevilla – Málaga"
-    },
     {
      "d": "9. 12. 20:00",
      "h": "Rayo Vallecano – Athletic Club"
@@ -764,6 +760,10 @@
     {
      "d": "11. 12. 21:00",
      "h": "Elche – Sevilla"
+    },
+    {
+     "d": "12. 12. 14:00",
+     "h": "Levante – Alavés"
     }
    ]
   },
