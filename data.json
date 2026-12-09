@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:04",
+ "updated": "2026-12-09 22:13",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -631,24 +631,24 @@
     },
     {
      "poz": 6,
+     "tym": "Athletic Club",
+     "z": 15,
+     "skore": "25:16",
+     "b": 23
+    },
+    {
+     "poz": 7,
      "tym": "Real Sociedad",
      "z": 16,
      "skore": "26:34",
      "b": 22
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "Villarreal",
      "z": 15,
      "skore": "24:20",
      "b": 21
-    },
-    {
-     "poz": 8,
-     "tym": "Athletic Club",
-     "z": 14,
-     "skore": "20:16",
-     "b": 20
     },
     {
      "poz": 9,
@@ -681,8 +681,8 @@
     {
      "poz": 13,
      "tym": "Rayo Vallecano",
-     "z": 14,
-     "skore": "18:23",
+     "z": 15,
+     "skore": "18:28",
      "b": 18
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Rayo Vallecano",
+     "s": "0:5",
+     "h": "Athletic Club"
+    },
+    {
      "d": "Sevilla",
      "s": "6:1",
      "h": "Málaga"
@@ -745,18 +750,9 @@
      "d": "Atlético Madrid",
      "s": "5:6",
      "h": "Real Betis"
-    },
-    {
-     "d": "Getafe",
-     "s": "0:3",
-     "h": "Valencia"
     }
    ],
    "zapasy": [
-    {
-     "d": "9. 12. 20:00",
-     "h": "Rayo Vallecano – Athletic Club"
-    },
     {
      "d": "11. 12. 21:00",
      "h": "Elche – Sevilla"
@@ -764,6 +760,10 @@
     {
      "d": "12. 12. 14:00",
      "h": "Levante – Alavés"
+    },
+    {
+     "d": "12. 12. 16:15",
+     "h": "Villarreal – Rayo Vallecano"
     }
    ]
   },
