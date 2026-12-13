@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 15:30",
+ "updated": "2026-12-13 19:06",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -245,9 +245,9 @@
     {
      "poz": 1,
      "tym": "Arsenal",
-     "z": 14,
-     "skore": "21:11",
-     "b": 31
+     "z": 15,
+     "skore": "25:12",
+     "b": 34
     },
     {
      "poz": 2,
@@ -258,24 +258,24 @@
     },
     {
      "poz": 3,
+     "tym": "Brighton & Hove Albion",
+     "z": 15,
+     "skore": "28:11",
+     "b": 27
+    },
+    {
+     "poz": 4,
      "tym": "Liverpool",
      "z": 15,
      "skore": "21:15",
      "b": 26
     },
     {
-     "poz": 4,
+     "poz": 5,
      "tym": "Brentford",
      "z": 15,
      "skore": "28:13",
      "b": 25
-    },
-    {
-     "poz": 5,
-     "tym": "Brighton & Hove Albion",
-     "z": 14,
-     "skore": "26:10",
-     "b": 24
     },
     {
      "poz": 6,
@@ -293,16 +293,16 @@
     },
     {
      "poz": 8,
-     "tym": "AFC Bournemouth",
-     "z": 14,
-     "skore": "20:17",
+     "tym": "Newcastle United",
+     "z": 15,
+     "skore": "21:20",
      "b": 22
     },
     {
      "poz": 9,
-     "tym": "Newcastle United",
+     "tym": "AFC Bournemouth",
      "z": 15,
-     "skore": "21:20",
+     "skore": "21:21",
      "b": 22
     },
     {
@@ -329,23 +329,23 @@
     {
      "poz": 13,
      "tym": "Everton",
-     "z": 14,
-     "skore": "16:19",
+     "z": 15,
+     "skore": "17:21",
      "b": 18
     },
     {
      "poz": 14,
-     "tym": "Coventry City",
-     "z": 14,
-     "skore": "16:27",
+     "tym": "Nottingham Forest",
+     "z": 15,
+     "skore": "15:20",
      "b": 15
     },
     {
      "poz": 15,
-     "tym": "Nottingham Forest",
+     "tym": "Coventry City",
      "z": 14,
-     "skore": "13:18",
-     "b": 14
+     "skore": "16:27",
+     "b": 15
     },
     {
      "poz": 16,
@@ -357,9 +357,9 @@
     {
      "poz": 17,
      "tym": "Sunderland",
-     "z": 14,
-     "skore": "10:21",
-     "b": 12
+     "z": 15,
+     "skore": "12:23",
+     "b": 13
     },
     {
      "poz": 18,
@@ -385,33 +385,33 @@
    ],
    "vysledky": [
     {
-     "d": "Manchester City",
-     "s": "3:3",
-     "h": "Chelsea"
+     "d": "Arsenal",
+     "s": "4:1",
+     "h": "AFC Bournemouth"
     },
     {
-     "d": "Fulham",
-     "s": "0:2",
-     "h": "Brentford"
+     "d": "Brighton & Hove Albion",
+     "s": "2:1",
+     "h": "Everton"
     },
     {
-     "d": "Ipswich Town",
-     "s": "0:3",
-     "h": "Newcastle United"
+     "d": "Sunderland",
+     "s": "2:2",
+     "h": "Nottingham Forest"
     }
    ],
    "zapasy": [
     {
-     "d": "13. 12. 15:00",
-     "h": "Arsenal – AFC Bournemouth"
+     "d": "13. 12. 17:30",
+     "h": "Coventry City – Aston Villa"
     },
     {
-     "d": "13. 12. 15:00",
-     "h": "Brighton & Hove Albion – Everton"
+     "d": "13. 12. 20:00",
+     "h": "Crystal Palace – Manchester United"
     },
     {
-     "d": "13. 12. 15:00",
-     "h": "Sunderland – Nottingham Forest"
+     "d": "14. 12. 21:00",
+     "h": "Hull City – Tottenham Hotspur"
     }
    ]
   },
@@ -428,9 +428,9 @@
     {
      "poz": 2,
      "tym": "Internazionale",
-     "z": 14,
-     "skore": "40:21",
-     "b": 33
+     "z": 15,
+     "skore": "43:24",
+     "b": 34
     },
     {
      "poz": 3,
@@ -505,9 +505,9 @@
     {
      "poz": 13,
      "tym": "Torino",
-     "z": 14,
-     "skore": "18:22",
-     "b": 15
+     "z": 15,
+     "skore": "21:25",
+     "b": 16
     },
     {
      "poz": 14,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Internazionale",
+     "s": "3:3",
+     "h": "Torino"
+    },
+    {
      "d": "Lazio",
      "s": "2:1",
      "h": "AS Roma"
@@ -569,18 +574,9 @@
      "d": "Como",
      "s": "2:1",
      "h": "Bologna"
-    },
-    {
-     "d": "Lecce",
-     "s": "0:1",
-     "h": "Sassuolo"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 15:00",
-     "h": "Internazionale – Torino"
-    },
     {
      "d": "13. 12. 18:00",
      "h": "Parma – Fiorentina"
@@ -588,6 +584,10 @@
     {
      "d": "13. 12. 20:45",
      "h": "Napoli – AC Milan"
+    },
+    {
+     "d": "14. 12. 18:30",
+     "h": "Atalanta – Genoa"
     }
    ]
   },
@@ -611,9 +611,9 @@
     {
      "poz": 3,
      "tym": "Atlético Madrid",
-     "z": 16,
-     "skore": "35:20",
-     "b": 34
+     "z": 17,
+     "skore": "37:22",
+     "b": 35
     },
     {
      "poz": 4,
@@ -631,17 +631,17 @@
     },
     {
      "poz": 6,
-     "tym": "Villarreal",
+     "tym": "Athletic Club",
      "z": 16,
-     "skore": "26:20",
+     "skore": "26:17",
      "b": 24
     },
     {
      "poz": 7,
-     "tym": "Athletic Club",
-     "z": 15,
-     "skore": "25:16",
-     "b": 23
+     "tym": "Villarreal",
+     "z": 16,
+     "skore": "26:20",
+     "b": 24
     },
     {
      "poz": 8,
@@ -666,17 +666,17 @@
     },
     {
      "poz": 11,
-     "tym": "Osasuna",
-     "z": 15,
-     "skore": "16:24",
+     "tym": "Deportivo",
+     "z": 16,
+     "skore": "20:24",
      "b": 19
     },
     {
      "poz": 12,
-     "tym": "Deportivo",
+     "tym": "Osasuna",
      "z": 15,
-     "skore": "19:23",
-     "b": 18
+     "skore": "16:24",
+     "b": 19
     },
     {
      "poz": 13,
@@ -695,9 +695,9 @@
     {
      "poz": 15,
      "tym": "Valencia",
-     "z": 15,
-     "skore": "13:21",
-     "b": 16
+     "z": 16,
+     "skore": "15:23",
+     "b": 17
     },
     {
      "poz": 16,
@@ -737,33 +737,33 @@
    ],
    "vysledky": [
     {
+     "d": "Deportivo",
+     "s": "1:1",
+     "h": "Athletic Club"
+    },
+    {
+     "d": "Atlético Madrid",
+     "s": "2:2",
+     "h": "Valencia"
+    },
+    {
      "d": "Real Betis",
      "s": "1:1",
      "h": "Racing Santander"
-    },
-    {
-     "d": "Málaga",
-     "s": "0:6",
-     "h": "Barcelona"
-    },
-    {
-     "d": "Villarreal",
-     "s": "2:0",
-     "h": "Rayo Vallecano"
     }
    ],
    "zapasy": [
     {
-     "d": "13. 12. 14:00",
-     "h": "Atlético Madrid – Valencia"
-    },
-    {
-     "d": "13. 12. 16:15",
-     "h": "Deportivo – Athletic Club"
-    },
-    {
      "d": "13. 12. 18:30",
      "h": "Real Sociedad – Getafe"
+    },
+    {
+     "d": "13. 12. 21:00",
+     "h": "Real Madrid – Osasuna"
+    },
+    {
+     "d": "14. 12. 21:00",
+     "h": "Espanyol – Celta Vigo"
     }
    ]
   },
@@ -808,44 +808,44 @@
     {
      "poz": 6,
      "tym": "Lille",
-     "z": 13,
-     "skore": "16:11",
+     "z": 14,
+     "skore": "16:13",
      "b": 22
     },
     {
      "poz": 7,
+     "tym": "Lorient",
+     "z": 14,
+     "skore": "14:11",
+     "b": 22
+    },
+    {
+     "poz": 8,
      "tym": "Brest",
      "z": 14,
      "skore": "23:17",
      "b": 21
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "Lens",
      "z": 14,
      "skore": "25:20",
      "b": 20
     },
     {
-     "poz": 9,
+     "poz": 10,
      "tym": "Nice",
      "z": 14,
      "skore": "22:19",
      "b": 20
     },
     {
-     "poz": 10,
+     "poz": 11,
      "tym": "Stade Rennais",
      "z": 13,
      "skore": "28:28",
      "b": 20
-    },
-    {
-     "poz": 11,
-     "tym": "Lorient",
-     "z": 13,
-     "skore": "12:11",
-     "b": 19
     },
     {
      "poz": 12,
@@ -899,6 +899,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lorient",
+     "s": "2:0",
+     "h": "Lille"
+    },
+    {
      "d": "Angers",
      "s": "1:0",
      "h": "Strasbourg"
@@ -907,18 +912,9 @@
      "d": "Brest",
      "s": "0:1",
      "h": "Troyes"
-    },
-    {
-     "d": "Le Havre AC",
-     "s": "2:0",
-     "h": "Le Mans"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 15:00",
-     "h": "Lorient – Lille"
-    },
     {
      "d": "13. 12. 17:15",
      "h": "Stade Rennais – AS Monaco"
@@ -926,6 +922,10 @@
     {
      "d": "13. 12. 20:45",
      "h": "Lyon – Marseille"
+    },
+    {
+     "d": "2. 1. 17:00",
+     "h": "Brest – Marseille"
     }
    ]
   }
