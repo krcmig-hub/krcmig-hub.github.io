@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 08:04",
+ "updated": "2026-12-13 15:30",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -42,8 +42,8 @@
     {
      "poz": 6,
      "tym": "SK Sigma Olomouc",
-     "z": 17,
-     "skore": "27:25",
+     "z": 18,
+     "skore": "28:27",
      "b": 27
     },
     {
@@ -105,9 +105,9 @@
     {
      "poz": 15,
      "tym": "1.FC Slovácko",
-     "z": 17,
-     "skore": "19:34",
-     "b": 13
+     "z": 18,
+     "skore": "21:35",
+     "b": 16
     },
     {
      "poz": 16,
@@ -421,29 +421,29 @@
     {
      "poz": 1,
      "tym": "Lazio",
-     "z": 14,
-     "skore": "32:12",
-     "b": 36
+     "z": 15,
+     "skore": "34:13",
+     "b": 39
     },
     {
      "poz": 2,
-     "tym": "AS Roma",
-     "z": 14,
-     "skore": "40:12",
-     "b": 33
-    },
-    {
-     "poz": 3,
      "tym": "Internazionale",
      "z": 14,
      "skore": "40:21",
      "b": 33
     },
     {
-     "poz": 4,
+     "poz": 3,
      "tym": "AC Milan",
      "z": 14,
      "skore": "30:14",
+     "b": 33
+    },
+    {
+     "poz": 4,
+     "tym": "AS Roma",
+     "z": 15,
+     "skore": "41:14",
      "b": 33
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lazio",
+     "s": "2:1",
+     "h": "AS Roma"
+    },
+    {
      "d": "Como",
      "s": "2:1",
      "h": "Bologna"
@@ -569,18 +574,9 @@
      "d": "Lecce",
      "s": "0:1",
      "h": "Sassuolo"
-    },
-    {
-     "d": "Cagliari",
-     "s": "0:0",
-     "h": "Venezia"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 12:30",
-     "h": "Lazio – AS Roma"
-    },
     {
      "d": "13. 12. 15:00",
      "h": "Internazionale – Torino"
@@ -588,6 +584,10 @@
     {
      "d": "13. 12. 18:00",
      "h": "Parma – Fiorentina"
+    },
+    {
+     "d": "13. 12. 20:45",
+     "h": "Napoli – AC Milan"
     }
    ]
   },
