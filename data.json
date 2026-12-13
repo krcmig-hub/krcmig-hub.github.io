@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 22:06",
+ "updated": "2026-12-13 08:04",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -449,9 +449,9 @@
     {
      "poz": 5,
      "tym": "Como",
-     "z": 14,
-     "skore": "23:12",
-     "b": 29
+     "z": 15,
+     "skore": "25:13",
+     "b": 32
     },
     {
      "poz": 6,
@@ -470,8 +470,8 @@
     {
      "poz": 8,
      "tym": "Bologna",
-     "z": 14,
-     "skore": "18:15",
+     "z": 15,
+     "skore": "19:17",
      "b": 22
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Como",
+     "s": "2:1",
+     "h": "Bologna"
+    },
+    {
      "d": "Lecce",
      "s": "0:1",
      "h": "Sassuolo"
@@ -569,18 +574,9 @@
      "d": "Cagliari",
      "s": "0:0",
      "h": "Venezia"
-    },
-    {
-     "d": "Udinese",
-     "s": "2:3",
-     "h": "Frosinone"
     }
    ],
    "zapasy": [
-    {
-     "d": "12. 12. 20:45",
-     "h": "Como – Bologna"
-    },
     {
      "d": "13. 12. 12:30",
      "h": "Lazio – AS Roma"
@@ -588,6 +584,10 @@
     {
      "d": "13. 12. 15:00",
      "h": "Internazionale – Torino"
+    },
+    {
+     "d": "13. 12. 18:00",
+     "h": "Parma – Fiorentina"
     }
    ]
   },
@@ -618,9 +618,9 @@
     {
      "poz": 4,
      "tym": "Real Betis",
-     "z": 15,
-     "skore": "27:22",
-     "b": 30
+     "z": 16,
+     "skore": "28:23",
+     "b": 31
     },
     {
      "poz": 5,
@@ -660,9 +660,9 @@
     {
      "poz": 10,
      "tym": "Racing Santander",
-     "z": 15,
-     "skore": "24:35",
-     "b": 20
+     "z": 16,
+     "skore": "25:36",
+     "b": 21
     },
     {
      "poz": 11,
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Real Betis",
+     "s": "1:1",
+     "h": "Racing Santander"
+    },
+    {
      "d": "Málaga",
      "s": "0:6",
      "h": "Barcelona"
@@ -745,18 +750,9 @@
      "d": "Villarreal",
      "s": "2:0",
      "h": "Rayo Vallecano"
-    },
-    {
-     "d": "Levante",
-     "s": "3:3",
-     "h": "Alavés"
     }
    ],
    "zapasy": [
-    {
-     "d": "12. 12. 21:00",
-     "h": "Real Betis – Racing Santander"
-    },
     {
      "d": "13. 12. 14:00",
      "h": "Atlético Madrid – Valencia"
@@ -764,6 +760,10 @@
     {
      "d": "13. 12. 16:15",
      "h": "Deportivo – Athletic Club"
+    },
+    {
+     "d": "13. 12. 18:30",
+     "h": "Real Sociedad – Getafe"
     }
    ]
   },
@@ -815,117 +815,117 @@
     {
      "poz": 7,
      "tym": "Brest",
-     "z": 13,
-     "skore": "23:16",
+     "z": 14,
+     "skore": "23:17",
      "b": 21
     },
     {
      "poz": 8,
-     "tym": "Nice",
-     "z": 13,
-     "skore": "21:17",
+     "tym": "Lens",
+     "z": 14,
+     "skore": "25:20",
      "b": 20
     },
     {
      "poz": 9,
+     "tym": "Nice",
+     "z": 14,
+     "skore": "22:19",
+     "b": 20
+    },
+    {
+     "poz": 10,
      "tym": "Stade Rennais",
      "z": 13,
      "skore": "28:28",
      "b": 20
     },
     {
-     "poz": 10,
+     "poz": 11,
      "tym": "Lorient",
      "z": 13,
      "skore": "12:11",
      "b": 19
     },
     {
-     "poz": 11,
+     "poz": 12,
      "tym": "Toulouse",
      "z": 14,
      "skore": "20:20",
      "b": 18
     },
     {
-     "poz": 12,
-     "tym": "Lens",
-     "z": 13,
-     "skore": "23:19",
-     "b": 17
-    },
-    {
      "poz": 13,
      "tym": "Le Mans",
-     "z": 13,
-     "skore": "17:22",
+     "z": 14,
+     "skore": "17:24",
      "b": 15
     },
     {
      "poz": 14,
-     "tym": "Strasbourg",
-     "z": 13,
-     "skore": "21:26",
-     "b": 13
+     "tym": "Troyes",
+     "z": 14,
+     "skore": "13:24",
+     "b": 14
     },
     {
      "poz": 15,
+     "tym": "Strasbourg",
+     "z": 14,
+     "skore": "21:27",
+     "b": 13
+    },
+    {
+     "poz": 16,
      "tym": "AJ Auxerre",
      "z": 14,
      "skore": "16:29",
      "b": 13
     },
     {
-     "poz": 16,
-     "tym": "Troyes",
-     "z": 13,
-     "skore": "12:24",
-     "b": 11
-    },
-    {
      "poz": 17,
      "tym": "Angers",
-     "z": 13,
-     "skore": "12:30",
-     "b": 8
+     "z": 14,
+     "skore": "13:30",
+     "b": 11
     },
     {
      "poz": 18,
      "tym": "Le Havre AC",
-     "z": 13,
-     "skore": "12:28",
-     "b": 5
+     "z": 14,
+     "skore": "14:28",
+     "b": 8
     }
    ],
    "vysledky": [
     {
-     "d": "Paris Saint-Germain",
-     "s": "2:0",
-     "h": "Paris FC"
-    },
-    {
-     "d": "AJ Auxerre",
-     "s": "1:1",
-     "h": "Toulouse"
-    },
-    {
-     "d": "Marseille",
+     "d": "Angers",
      "s": "1:0",
-     "h": "Nice"
+     "h": "Strasbourg"
+    },
+    {
+     "d": "Brest",
+     "s": "0:1",
+     "h": "Troyes"
+    },
+    {
+     "d": "Le Havre AC",
+     "s": "2:0",
+     "h": "Le Mans"
     }
    ],
    "zapasy": [
     {
-     "d": "12. 12. 20:45",
-     "h": "Angers – Strasbourg"
+     "d": "13. 12. 15:00",
+     "h": "Lorient – Lille"
     },
     {
-     "d": "12. 12. 20:45",
-     "h": "Brest – Troyes"
+     "d": "13. 12. 17:15",
+     "h": "Stade Rennais – AS Monaco"
     },
     {
-     "d": "12. 12. 20:45",
-     "h": "Le Havre AC – Le Mans"
+     "d": "13. 12. 20:45",
+     "h": "Lyon – Marseille"
     }
    ]
   }
