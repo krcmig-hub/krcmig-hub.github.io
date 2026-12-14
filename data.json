@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 21:59",
+ "updated": "2026-12-14 08:07",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -435,9 +435,9 @@
     {
      "poz": 3,
      "tym": "AC Milan",
-     "z": 14,
-     "skore": "30:14",
-     "b": 33
+     "z": 15,
+     "skore": "31:15",
+     "b": 34
     },
     {
      "poz": 4,
@@ -477,9 +477,9 @@
     {
      "poz": 9,
      "tym": "Napoli",
-     "z": 14,
-     "skore": "19:15",
-     "b": 19
+     "z": 15,
+     "skore": "20:16",
+     "b": 20
     },
     {
      "poz": 10,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Napoli",
+     "s": "1:1",
+     "h": "AC Milan"
+    },
+    {
      "d": "Parma",
      "s": "1:0",
      "h": "Fiorentina"
@@ -569,18 +574,9 @@
      "d": "Internazionale",
      "s": "3:3",
      "h": "Torino"
-    },
-    {
-     "d": "Lazio",
-     "s": "2:1",
-     "h": "AS Roma"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 20:45",
-     "h": "Napoli – AC Milan"
-    },
     {
      "d": "14. 12. 18:30",
      "h": "Atalanta – Genoa"
@@ -588,6 +584,10 @@
     {
      "d": "14. 12. 20:45",
      "h": "Juventus – Monza"
+    },
+    {
+     "d": "18. 12. 18:30",
+     "h": "Frosinone – Lazio"
     }
    ]
   },
@@ -604,9 +604,9 @@
     {
      "poz": 2,
      "tym": "Real Madrid",
-     "z": 16,
-     "skore": "39:14",
-     "b": 37
+     "z": 17,
+     "skore": "44:14",
+     "b": 40
     },
     {
      "poz": 3,
@@ -674,8 +674,8 @@
     {
      "poz": 12,
      "tym": "Osasuna",
-     "z": 15,
-     "skore": "16:24",
+     "z": 16,
+     "skore": "16:29",
      "b": 19
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Real Madrid",
+     "s": "5:0",
+     "h": "Osasuna"
+    },
+    {
      "d": "Real Sociedad",
      "s": "2:0",
      "h": "Getafe"
@@ -745,18 +750,9 @@
      "d": "Deportivo",
      "s": "1:1",
      "h": "Athletic Club"
-    },
-    {
-     "d": "Atlético Madrid",
-     "s": "2:2",
-     "h": "Valencia"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 21:00",
-     "h": "Real Madrid – Osasuna"
-    },
     {
      "d": "14. 12. 21:00",
      "h": "Espanyol – Celta Vigo"
@@ -764,6 +760,10 @@
     {
      "d": "19. 12. 14:00",
      "h": "Sevilla – Racing Santander"
+    },
+    {
+     "d": "19. 12. 16:15",
+     "h": "Valencia – Espanyol"
     }
    ]
   },
@@ -780,9 +780,9 @@
     {
      "poz": 2,
      "tym": "Marseille",
-     "z": 13,
-     "skore": "27:17",
-     "b": 24
+     "z": 14,
+     "skore": "29:18",
+     "b": 27
     },
     {
      "poz": 3,
@@ -794,8 +794,8 @@
     {
      "poz": 4,
      "tym": "Lyon",
-     "z": 13,
-     "skore": "19:13",
+     "z": 14,
+     "skore": "20:15",
      "b": 23
     },
     {
@@ -899,6 +899,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lyon",
+     "s": "1:2",
+     "h": "Marseille"
+    },
+    {
      "d": "Stade Rennais",
      "s": "4:2",
      "h": "AS Monaco"
@@ -907,18 +912,9 @@
      "d": "Lorient",
      "s": "2:0",
      "h": "Lille"
-    },
-    {
-     "d": "Angers",
-     "s": "1:0",
-     "h": "Strasbourg"
     }
    ],
    "zapasy": [
-    {
-     "d": "13. 12. 20:45",
-     "h": "Lyon – Marseille"
-    },
     {
      "d": "2. 1. 17:00",
      "h": "Brest – Marseille"
@@ -926,6 +922,10 @@
     {
      "d": "2. 1. 21:00",
      "h": "AS Monaco – Nice"
+    },
+    {
+     "d": "2. 1. 21:00",
+     "h": "Lorient – AJ Auxerre"
     }
    ]
   }
