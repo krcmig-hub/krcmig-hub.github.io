@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 08:07",
+ "updated": "2026-12-14 22:17",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -28,51 +28,51 @@
     {
      "poz": 4,
      "tym": "AC Sparta Praha",
-     "z": 17,
-     "skore": "32:19",
+     "z": 18,
+     "skore": "33:22",
      "b": 28
     },
     {
      "poz": 5,
+     "tym": "FK Teplice",
+     "z": 18,
+     "skore": "31:29",
+     "b": 28
+    },
+    {
+     "poz": 6,
      "tym": "FC Viktoria Plzeň",
      "z": 17,
      "skore": "34:25",
      "b": 27
     },
     {
-     "poz": 6,
+     "poz": 7,
      "tym": "SK Sigma Olomouc",
      "z": 18,
      "skore": "28:27",
      "b": 27
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "FK Jablonec",
      "z": 17,
      "skore": "20:22",
      "b": 27
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "Bohemians Praha 1905",
      "z": 17,
      "skore": "22:19",
      "b": 26
     },
     {
-     "poz": 9,
+     "poz": 10,
      "tym": "FC Zbrojovka Brno",
      "z": 18,
      "skore": "20:24",
      "b": 26
-    },
-    {
-     "poz": 10,
-     "tym": "FK Teplice",
-     "z": 17,
-     "skore": "28:28",
-     "b": 25
     },
     {
      "poz": 11,
@@ -476,23 +476,23 @@
     },
     {
      "poz": 9,
+     "tym": "Atalanta",
+     "z": 15,
+     "skore": "28:27",
+     "b": 22
+    },
+    {
+     "poz": 10,
      "tym": "Napoli",
      "z": 15,
      "skore": "20:16",
      "b": 20
     },
     {
-     "poz": 10,
-     "tym": "Atalanta",
-     "z": 14,
-     "skore": "25:27",
-     "b": 19
-    },
-    {
      "poz": 11,
      "tym": "Genoa",
-     "z": 14,
-     "skore": "15:22",
+     "z": 15,
+     "skore": "15:25",
      "b": 17
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Atalanta",
+     "s": "3:0",
+     "h": "Genoa"
+    },
+    {
      "d": "Napoli",
      "s": "1:1",
      "h": "AC Milan"
@@ -569,18 +574,9 @@
      "d": "Parma",
      "s": "1:0",
      "h": "Fiorentina"
-    },
-    {
-     "d": "Internazionale",
-     "s": "3:3",
-     "h": "Torino"
     }
    ],
    "zapasy": [
-    {
-     "d": "14. 12. 18:30",
-     "h": "Atalanta – Genoa"
-    },
     {
      "d": "14. 12. 20:45",
      "h": "Juventus – Monza"
@@ -588,6 +584,10 @@
     {
      "d": "18. 12. 18:30",
      "h": "Frosinone – Lazio"
+    },
+    {
+     "d": "18. 12. 20:45",
+     "h": "Lecce – Internazionale"
     }
    ]
   },
