@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 07:40",
+ "updated": "2026-12-18 21:38",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -421,9 +421,9 @@
     {
      "poz": 1,
      "tym": "Lazio",
-     "z": 15,
-     "skore": "34:13",
-     "b": 39
+     "z": 16,
+     "skore": "40:15",
+     "b": 42
     },
     {
      "poz": 2,
@@ -456,8 +456,8 @@
     {
      "poz": 6,
      "tym": "Frosinone",
-     "z": 15,
-     "skore": "35:26",
+     "z": 16,
+     "skore": "37:32",
      "b": 27
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Frosinone",
+     "s": "2:6",
+     "h": "Lazio"
+    },
+    {
      "d": "Juventus",
      "s": "1:2",
      "h": "Monza"
@@ -569,18 +574,9 @@
      "d": "Atalanta",
      "s": "3:0",
      "h": "Genoa"
-    },
-    {
-     "d": "Napoli",
-     "s": "1:1",
-     "h": "AC Milan"
     }
    ],
    "zapasy": [
-    {
-     "d": "18. 12. 18:30",
-     "h": "Frosinone – Lazio"
-    },
     {
      "d": "18. 12. 20:45",
      "h": "Lecce – Internazionale"
@@ -588,6 +584,10 @@
     {
      "d": "19. 12. 15:00",
      "h": "Sassuolo – Parma"
+    },
+    {
+     "d": "19. 12. 18:00",
+     "h": "AC Milan – Como"
     }
    ]
   },
