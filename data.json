@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:38",
+ "updated": "2026-12-19 06:39",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -428,9 +428,9 @@
     {
      "poz": 2,
      "tym": "Internazionale",
-     "z": 15,
-     "skore": "43:24",
-     "b": 34
+     "z": 16,
+     "skore": "48:25",
+     "b": 37
     },
     {
      "poz": 3,
@@ -519,8 +519,8 @@
     {
      "poz": 15,
      "tym": "Lecce",
-     "z": 15,
-     "skore": "14:28",
+     "z": 16,
+     "skore": "15:33",
      "b": 13
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Lecce",
+     "s": "1:5",
+     "h": "Internazionale"
+    },
+    {
      "d": "Frosinone",
      "s": "2:6",
      "h": "Lazio"
@@ -569,18 +574,9 @@
      "d": "Juventus",
      "s": "1:2",
      "h": "Monza"
-    },
-    {
-     "d": "Atalanta",
-     "s": "3:0",
-     "h": "Genoa"
     }
    ],
    "zapasy": [
-    {
-     "d": "18. 12. 20:45",
-     "h": "Lecce – Internazionale"
-    },
     {
      "d": "19. 12. 15:00",
      "h": "Sassuolo – Parma"
@@ -588,6 +584,10 @@
     {
      "d": "19. 12. 18:00",
      "h": "AC Milan – Como"
+    },
+    {
+     "d": "19. 12. 20:45",
+     "h": "AS Roma – Juventus"
     }
    ]
   },
