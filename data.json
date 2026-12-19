@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:31",
+ "updated": "2026-12-19 21:36",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -258,24 +258,24 @@
     },
     {
      "poz": 3,
+     "tym": "Liverpool",
+     "z": 16,
+     "skore": "23:16",
+     "b": 29
+    },
+    {
+     "poz": 4,
      "tym": "Brighton & Hove Albion",
      "z": 15,
      "skore": "28:11",
      "b": 27
     },
     {
-     "poz": 4,
+     "poz": 5,
      "tym": "Leeds United",
      "z": 16,
      "skore": "22:12",
      "b": 27
-    },
-    {
-     "poz": 5,
-     "tym": "Liverpool",
-     "z": 15,
-     "skore": "21:15",
-     "b": 26
     },
     {
      "poz": 6,
@@ -322,8 +322,8 @@
     {
      "poz": 12,
      "tym": "Tottenham Hotspur",
-     "z": 15,
-     "skore": "16:15",
+     "z": 16,
+     "skore": "17:17",
      "b": 20
     },
     {
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Liverpool",
+     "s": "2:1",
+     "h": "Tottenham Hotspur"
+    },
+    {
      "d": "AFC Bournemouth",
      "s": "1:1",
      "h": "Coventry City"
@@ -393,18 +398,9 @@
      "d": "Leeds United",
      "s": "3:0",
      "h": "Fulham"
-    },
-    {
-     "d": "Manchester City",
-     "s": "2:1",
-     "h": "Hull City"
     }
    ],
    "zapasy": [
-    {
-     "d": "19. 12. 18:30",
-     "h": "Liverpool – Tottenham Hotspur"
-    },
     {
      "d": "20. 12. 15:00",
      "h": "Brighton & Hove Albion – Ipswich Town"
@@ -412,6 +408,10 @@
     {
      "d": "20. 12. 15:00",
      "h": "Nottingham Forest – Everton"
+    },
+    {
+     "d": "20. 12. 15:00",
+     "h": "Sunderland – Crystal Palace"
     }
    ]
   },
@@ -435,9 +435,9 @@
     {
      "poz": 3,
      "tym": "AC Milan",
-     "z": 15,
-     "skore": "31:15",
-     "b": 34
+     "z": 16,
+     "skore": "32:16",
+     "b": 35
     },
     {
      "poz": 4,
@@ -449,9 +449,9 @@
     {
      "poz": 5,
      "tym": "Como",
-     "z": 15,
-     "skore": "25:13",
-     "b": 32
+     "z": 16,
+     "skore": "26:14",
+     "b": 33
     },
     {
      "poz": 6,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "AC Milan",
+     "s": "1:1",
+     "h": "Como"
+    },
+    {
      "d": "Sassuolo",
      "s": "4:1",
      "h": "Parma"
@@ -569,18 +574,9 @@
      "d": "Lecce",
      "s": "1:5",
      "h": "Internazionale"
-    },
-    {
-     "d": "Frosinone",
-     "s": "2:6",
-     "h": "Lazio"
     }
    ],
    "zapasy": [
-    {
-     "d": "19. 12. 18:00",
-     "h": "AC Milan – Como"
-    },
     {
      "d": "19. 12. 20:45",
      "h": "AS Roma – Juventus"
@@ -588,6 +584,10 @@
     {
      "d": "20. 12. 12:30",
      "h": "Fiorentina – Bologna"
+    },
+    {
+     "d": "20. 12. 15:00",
+     "h": "Torino – Cagliari"
     }
    ]
   },
@@ -631,23 +631,23 @@
     },
     {
      "poz": 6,
+     "tym": "Villarreal",
+     "z": 17,
+     "skore": "29:21",
+     "b": 27
+    },
+    {
+     "poz": 7,
      "tym": "Real Sociedad",
      "z": 17,
      "skore": "28:34",
      "b": 25
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "Athletic Club",
      "z": 16,
      "skore": "26:17",
-     "b": 24
-    },
-    {
-     "poz": 8,
-     "tym": "Villarreal",
-     "z": 16,
-     "skore": "26:20",
      "b": 24
     },
     {
@@ -681,8 +681,8 @@
     {
      "poz": 13,
      "tym": "Osasuna",
-     "z": 16,
-     "skore": "16:29",
+     "z": 17,
+     "skore": "17:32",
      "b": 19
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Osasuna",
+     "s": "1:3",
+     "h": "Villarreal"
+    },
+    {
      "d": "Valencia",
      "s": "0:2",
      "h": "Espanyol"
@@ -745,18 +750,9 @@
      "d": "Sevilla",
      "s": "4:0",
      "h": "Racing Santander"
-    },
-    {
-     "d": "Espanyol",
-     "s": "1:1",
-     "h": "Celta Vigo"
     }
    ],
    "zapasy": [
-    {
-     "d": "19. 12. 18:30",
-     "h": "Osasuna – Villarreal"
-    },
     {
      "d": "19. 12. 21:00",
      "h": "Barcelona – Real Sociedad"
@@ -764,6 +760,10 @@
     {
      "d": "20. 12. 14:00",
      "h": "Rayo Vallecano – Málaga"
+    },
+    {
+     "d": "20. 12. 16:15",
+     "h": "Celta Vigo – Atlético Madrid"
     }
    ]
   },
