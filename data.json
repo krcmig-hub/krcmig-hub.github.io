@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 18:52",
+ "updated": "2026-12-20 21:57",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -245,9 +245,9 @@
     {
      "poz": 1,
      "tym": "Arsenal",
-     "z": 15,
-     "skore": "25:12",
-     "b": 34
+     "z": 16,
+     "skore": "28:14",
+     "b": 37
     },
     {
      "poz": 2,
@@ -378,12 +378,17 @@
     {
      "poz": 20,
      "tym": "Manchester United",
-     "z": 15,
-     "skore": "19:32",
+     "z": 16,
+     "skore": "21:35",
      "b": 11
     }
    ],
    "vysledky": [
+    {
+     "d": "Arsenal",
+     "s": "3:2",
+     "h": "Manchester United"
+    },
     {
      "d": "Brighton & Hove Albion",
      "s": "4:0",
@@ -393,18 +398,9 @@
      "d": "Nottingham Forest",
      "s": "2:1",
      "h": "Everton"
-    },
-    {
-     "d": "Sunderland",
-     "s": "2:2",
-     "h": "Crystal Palace"
     }
    ],
    "zapasy": [
-    {
-     "d": "20. 12. 17:30",
-     "h": "Arsenal – Manchester United"
-    },
     {
      "d": "21. 12. 21:00",
      "h": "Chelsea – Aston Villa"
@@ -412,6 +408,10 @@
     {
      "d": "26. 12. 13:30",
      "h": "Aston Villa – Leeds United"
+    },
+    {
+     "d": "26. 12. 16:00",
+     "h": "Everton – Sunderland"
     }
    ]
   },
@@ -504,16 +504,16 @@
     },
     {
      "poz": 13,
-     "tym": "Genoa",
-     "z": 15,
-     "skore": "15:25",
+     "tym": "Cagliari",
+     "z": 16,
+     "skore": "11:22",
      "b": 17
     },
     {
      "poz": 14,
-     "tym": "Cagliari",
+     "tym": "Genoa",
      "z": 16,
-     "skore": "11:22",
+     "skore": "15:27",
      "b": 17
     },
     {
@@ -539,27 +539,32 @@
     },
     {
      "poz": 18,
+     "tym": "Udinese",
+     "z": 16,
+     "skore": "18:33",
+     "b": 12
+    },
+    {
+     "poz": 19,
      "tym": "Venezia",
      "z": 16,
      "skore": "11:28",
      "b": 11
     },
     {
-     "poz": 19,
+     "poz": 20,
      "tym": "Parma",
      "z": 16,
      "skore": "12:30",
      "b": 11
-    },
-    {
-     "poz": 20,
-     "tym": "Udinese",
-     "z": 15,
-     "skore": "16:33",
-     "b": 9
     }
    ],
    "vysledky": [
+    {
+     "d": "Genoa",
+     "s": "0:2",
+     "h": "Udinese"
+    },
     {
      "d": "Torino",
      "s": "1:0",
@@ -569,18 +574,9 @@
      "d": "Venezia",
      "s": "1:2",
      "h": "Monza"
-    },
-    {
-     "d": "Fiorentina",
-     "s": "1:3",
-     "h": "Bologna"
     }
    ],
    "zapasy": [
-    {
-     "d": "20. 12. 18:00",
-     "h": "Genoa – Udinese"
-    },
     {
      "d": "20. 12. 20:45",
      "h": "Atalanta – Napoli"
@@ -588,6 +584,10 @@
     {
      "d": "2. 1. 12:30",
      "h": "Cagliari – Genoa"
+    },
+    {
+     "d": "2. 1. 15:00",
+     "h": "Fiorentina – Lazio"
     }
    ]
   },
@@ -652,16 +652,16 @@
     },
     {
      "poz": 9,
-     "tym": "Espanyol",
+     "tym": "Alavés",
      "z": 17,
-     "skore": "19:17",
-     "b": 21
+     "skore": "27:24",
+     "b": 24
     },
     {
      "poz": 10,
-     "tym": "Alavés",
-     "z": 16,
-     "skore": "25:24",
+     "tym": "Espanyol",
+     "z": 17,
+     "skore": "19:17",
      "b": 21
     },
     {
@@ -701,30 +701,30 @@
     },
     {
      "poz": 16,
+     "tym": "Getafe",
+     "z": 17,
+     "skore": "9:26",
+     "b": 16
+    },
+    {
+     "poz": 17,
      "tym": "Celta Vigo",
      "z": 17,
      "skore": "14:21",
      "b": 14
     },
     {
-     "poz": 17,
-     "tym": "Levante",
-     "z": 16,
-     "skore": "22:30",
-     "b": 13
-    },
-    {
      "poz": 18,
-     "tym": "Getafe",
-     "z": 16,
-     "skore": "8:26",
+     "tym": "Levante",
+     "z": 17,
+     "skore": "22:31",
      "b": 13
     },
     {
      "poz": 19,
      "tym": "Elche",
-     "z": 16,
-     "skore": "17:26",
+     "z": 17,
+     "skore": "17:28",
      "b": 12
     },
     {
@@ -737,33 +737,33 @@
    ],
    "vysledky": [
     {
+     "d": "Alavés",
+     "s": "2:0",
+     "h": "Elche"
+    },
+    {
+     "d": "Getafe",
+     "s": "1:0",
+     "h": "Levante"
+    },
+    {
      "d": "Celta Vigo",
      "s": "0:2",
      "h": "Atlético Madrid"
-    },
-    {
-     "d": "Rayo Vallecano",
-     "s": "3:2",
-     "h": "Málaga"
-    },
-    {
-     "d": "Barcelona",
-     "s": "3:0",
-     "h": "Real Sociedad"
     }
    ],
    "zapasy": [
     {
-     "d": "20. 12. 18:30",
-     "h": "Alavés – Elche"
-    },
-    {
-     "d": "20. 12. 18:30",
-     "h": "Getafe – Levante"
-    },
-    {
      "d": "20. 12. 21:00",
      "h": "Deportivo – Real Madrid"
+    },
+    {
+     "d": "21. 12. 21:00",
+     "h": "Athletic Club – Real Betis"
+    },
+    {
+     "d": "2. 1. 14:00",
+     "h": "Rayo Vallecano – Atlético Madrid"
     }
    ]
   },
