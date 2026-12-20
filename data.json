@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 06:37",
+ "updated": "2026-12-20 14:55",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -470,9 +470,9 @@
     {
      "poz": 8,
      "tym": "Bologna",
-     "z": 15,
-     "skore": "19:17",
-     "b": 22
+     "z": 16,
+     "skore": "22:18",
+     "b": 25
     },
     {
      "poz": 9,
@@ -533,8 +533,8 @@
     {
      "poz": 17,
      "tym": "Fiorentina",
-     "z": 15,
-     "skore": "20:31",
+     "z": 16,
+     "skore": "21:34",
      "b": 12
     },
     {
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Fiorentina",
+     "s": "1:3",
+     "h": "Bologna"
+    },
+    {
      "d": "AS Roma",
      "s": "0:3",
      "h": "Juventus"
@@ -569,18 +574,9 @@
      "d": "AC Milan",
      "s": "1:1",
      "h": "Como"
-    },
-    {
-     "d": "Sassuolo",
-     "s": "4:1",
-     "h": "Parma"
     }
    ],
    "zapasy": [
-    {
-     "d": "20. 12. 12:30",
-     "h": "Fiorentina – Bologna"
-    },
     {
      "d": "20. 12. 15:00",
      "h": "Torino – Cagliari"
@@ -588,6 +584,10 @@
     {
      "d": "20. 12. 15:00",
      "h": "Venezia – Monza"
+    },
+    {
+     "d": "20. 12. 18:00",
+     "h": "Genoa – Udinese"
     }
    ]
   },
