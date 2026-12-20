@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:55",
+ "updated": "2026-12-20 18:52",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -258,17 +258,17 @@
     },
     {
      "poz": 3,
+     "tym": "Brighton & Hove Albion",
+     "z": 16,
+     "skore": "32:11",
+     "b": 30
+    },
+    {
+     "poz": 4,
      "tym": "Liverpool",
      "z": 16,
      "skore": "23:16",
      "b": 29
-    },
-    {
-     "poz": 4,
-     "tym": "Brighton & Hove Albion",
-     "z": 15,
-     "skore": "28:11",
-     "b": 27
     },
     {
      "poz": 5,
@@ -328,90 +328,90 @@
     },
     {
      "poz": 13,
-     "tym": "Everton",
-     "z": 15,
+     "tym": "Nottingham Forest",
+     "z": 16,
      "skore": "17:21",
      "b": 18
     },
     {
      "poz": 14,
+     "tym": "Everton",
+     "z": 16,
+     "skore": "18:23",
+     "b": 18
+    },
+    {
+     "poz": 15,
      "tym": "Coventry City",
      "z": 16,
      "skore": "17:34",
      "b": 16
     },
     {
-     "poz": 15,
-     "tym": "Nottingham Forest",
-     "z": 15,
-     "skore": "15:20",
-     "b": 15
+     "poz": 16,
+     "tym": "Sunderland",
+     "z": 16,
+     "skore": "14:25",
+     "b": 14
     },
     {
-     "poz": 16,
+     "poz": 17,
      "tym": "Fulham",
      "z": 16,
      "skore": "15:23",
      "b": 13
     },
     {
-     "poz": 17,
-     "tym": "Sunderland",
-     "z": 15,
-     "skore": "12:23",
-     "b": 13
-    },
-    {
      "poz": 18,
-     "tym": "Ipswich Town",
-     "z": 15,
-     "skore": "18:31",
+     "tym": "Crystal Palace",
+     "z": 16,
+     "skore": "22:38",
      "b": 12
     },
     {
      "poz": 19,
-     "tym": "Manchester United",
-     "z": 15,
-     "skore": "19:32",
-     "b": 11
+     "tym": "Ipswich Town",
+     "z": 16,
+     "skore": "18:35",
+     "b": 12
     },
     {
      "poz": 20,
-     "tym": "Crystal Palace",
+     "tym": "Manchester United",
      "z": 15,
-     "skore": "20:36",
+     "skore": "19:32",
      "b": 11
     }
    ],
    "vysledky": [
     {
-     "d": "Liverpool",
+     "d": "Brighton & Hove Albion",
+     "s": "4:0",
+     "h": "Ipswich Town"
+    },
+    {
+     "d": "Nottingham Forest",
      "s": "2:1",
-     "h": "Tottenham Hotspur"
+     "h": "Everton"
     },
     {
-     "d": "AFC Bournemouth",
-     "s": "1:1",
-     "h": "Coventry City"
-    },
-    {
-     "d": "Leeds United",
-     "s": "3:0",
-     "h": "Fulham"
+     "d": "Sunderland",
+     "s": "2:2",
+     "h": "Crystal Palace"
     }
    ],
    "zapasy": [
     {
-     "d": "20. 12. 15:00",
-     "h": "Brighton & Hove Albion – Ipswich Town"
+     "d": "20. 12. 17:30",
+     "h": "Arsenal – Manchester United"
     },
     {
-     "d": "20. 12. 15:00",
-     "h": "Nottingham Forest – Everton"
+     "d": "21. 12. 21:00",
+     "h": "Chelsea – Aston Villa"
     },
     {
-     "d": "20. 12. 15:00",
-     "h": "Sunderland – Crystal Palace"
+     "d": "26. 12. 13:30",
+     "h": "Aston Villa – Leeds United"
     }
    ]
   },
@@ -490,31 +490,31 @@
     },
     {
      "poz": 11,
+     "tym": "Torino",
+     "z": 16,
+     "skore": "22:25",
+     "b": 19
+    },
+    {
+     "poz": 12,
+     "tym": "Monza",
+     "z": 16,
+     "skore": "26:31",
+     "b": 19
+    },
+    {
+     "poz": 13,
      "tym": "Genoa",
      "z": 15,
      "skore": "15:25",
      "b": 17
     },
     {
-     "poz": 12,
-     "tym": "Cagliari",
-     "z": 15,
-     "skore": "11:21",
-     "b": 17
-    },
-    {
-     "poz": 13,
-     "tym": "Torino",
-     "z": 15,
-     "skore": "21:25",
-     "b": 16
-    },
-    {
      "poz": 14,
-     "tym": "Monza",
-     "z": 15,
-     "skore": "24:30",
-     "b": 16
+     "tym": "Cagliari",
+     "z": 16,
+     "skore": "11:22",
+     "b": 17
     },
     {
      "poz": 15,
@@ -540,8 +540,8 @@
     {
      "poz": 18,
      "tym": "Venezia",
-     "z": 15,
-     "skore": "10:26",
+     "z": 16,
+     "skore": "11:28",
      "b": 11
     },
     {
@@ -561,33 +561,33 @@
    ],
    "vysledky": [
     {
+     "d": "Torino",
+     "s": "1:0",
+     "h": "Cagliari"
+    },
+    {
+     "d": "Venezia",
+     "s": "1:2",
+     "h": "Monza"
+    },
+    {
      "d": "Fiorentina",
      "s": "1:3",
      "h": "Bologna"
-    },
-    {
-     "d": "AS Roma",
-     "s": "0:3",
-     "h": "Juventus"
-    },
-    {
-     "d": "AC Milan",
-     "s": "1:1",
-     "h": "Como"
     }
    ],
    "zapasy": [
     {
-     "d": "20. 12. 15:00",
-     "h": "Torino – Cagliari"
-    },
-    {
-     "d": "20. 12. 15:00",
-     "h": "Venezia – Monza"
-    },
-    {
      "d": "20. 12. 18:00",
      "h": "Genoa – Udinese"
+    },
+    {
+     "d": "20. 12. 20:45",
+     "h": "Atalanta – Napoli"
+    },
+    {
+     "d": "2. 1. 12:30",
+     "h": "Cagliari – Genoa"
     }
    ]
   },
@@ -611,9 +611,9 @@
     {
      "poz": 3,
      "tym": "Atlético Madrid",
-     "z": 17,
-     "skore": "37:22",
-     "b": 35
+     "z": 18,
+     "skore": "39:22",
+     "b": 38
     },
     {
      "poz": 4,
@@ -666,31 +666,31 @@
     },
     {
      "poz": 11,
+     "tym": "Rayo Vallecano",
+     "z": 17,
+     "skore": "21:32",
+     "b": 21
+    },
+    {
+     "poz": 12,
      "tym": "Racing Santander",
      "z": 17,
      "skore": "25:40",
      "b": 21
     },
     {
-     "poz": 12,
+     "poz": 13,
      "tym": "Deportivo",
      "z": 16,
      "skore": "20:24",
      "b": 19
     },
     {
-     "poz": 13,
+     "poz": 14,
      "tym": "Osasuna",
      "z": 17,
      "skore": "17:32",
      "b": 19
-    },
-    {
-     "poz": 14,
-     "tym": "Rayo Vallecano",
-     "z": 16,
-     "skore": "18:30",
-     "b": 18
     },
     {
      "poz": 15,
@@ -702,8 +702,8 @@
     {
      "poz": 16,
      "tym": "Celta Vigo",
-     "z": 16,
-     "skore": "14:19",
+     "z": 17,
+     "skore": "14:21",
      "b": 14
     },
     {
@@ -730,40 +730,40 @@
     {
      "poz": 20,
      "tym": "Málaga",
-     "z": 16,
-     "skore": "13:40",
+     "z": 17,
+     "skore": "15:43",
      "b": 5
     }
    ],
    "vysledky": [
     {
+     "d": "Celta Vigo",
+     "s": "0:2",
+     "h": "Atlético Madrid"
+    },
+    {
+     "d": "Rayo Vallecano",
+     "s": "3:2",
+     "h": "Málaga"
+    },
+    {
      "d": "Barcelona",
      "s": "3:0",
      "h": "Real Sociedad"
-    },
-    {
-     "d": "Osasuna",
-     "s": "1:3",
-     "h": "Villarreal"
-    },
-    {
-     "d": "Valencia",
-     "s": "0:2",
-     "h": "Espanyol"
     }
    ],
    "zapasy": [
     {
-     "d": "20. 12. 14:00",
-     "h": "Rayo Vallecano – Málaga"
-    },
-    {
-     "d": "20. 12. 16:15",
-     "h": "Celta Vigo – Atlético Madrid"
+     "d": "20. 12. 18:30",
+     "h": "Alavés – Elche"
     },
     {
      "d": "20. 12. 18:30",
-     "h": "Alavés – Elche"
+     "h": "Getafe – Levante"
+    },
+    {
+     "d": "20. 12. 21:00",
+     "h": "Deportivo – Real Madrid"
     }
    ]
   },
