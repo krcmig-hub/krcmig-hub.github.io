@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 21:36",
+ "updated": "2026-12-20 06:37",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -442,8 +442,8 @@
     {
      "poz": 4,
      "tym": "AS Roma",
-     "z": 15,
-     "skore": "41:14",
+     "z": 16,
+     "skore": "41:17",
      "b": 33
     },
     {
@@ -455,17 +455,17 @@
     },
     {
      "poz": 6,
-     "tym": "Frosinone",
+     "tym": "Juventus",
      "z": 16,
-     "skore": "37:32",
+     "skore": "27:17",
      "b": 27
     },
     {
      "poz": 7,
-     "tym": "Juventus",
-     "z": 15,
-     "skore": "24:17",
-     "b": 24
+     "tym": "Frosinone",
+     "z": 16,
+     "skore": "37:32",
+     "b": 27
     },
     {
      "poz": 8,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "AS Roma",
+     "s": "0:3",
+     "h": "Juventus"
+    },
+    {
      "d": "AC Milan",
      "s": "1:1",
      "h": "Como"
@@ -569,18 +574,9 @@
      "d": "Sassuolo",
      "s": "4:1",
      "h": "Parma"
-    },
-    {
-     "d": "Lecce",
-     "s": "1:5",
-     "h": "Internazionale"
     }
    ],
    "zapasy": [
-    {
-     "d": "19. 12. 20:45",
-     "h": "AS Roma – Juventus"
-    },
     {
      "d": "20. 12. 12:30",
      "h": "Fiorentina – Bologna"
@@ -588,6 +584,10 @@
     {
      "d": "20. 12. 15:00",
      "h": "Torino – Cagliari"
+    },
+    {
+     "d": "20. 12. 15:00",
+     "h": "Venezia – Monza"
     }
    ]
   },
@@ -597,9 +597,9 @@
     {
      "poz": 1,
      "tym": "Barcelona",
-     "z": 17,
-     "skore": "68:18",
-     "b": 48
+     "z": 18,
+     "skore": "71:18",
+     "b": 51
     },
     {
      "poz": 2,
@@ -639,8 +639,8 @@
     {
      "poz": 7,
      "tym": "Real Sociedad",
-     "z": 17,
-     "skore": "28:34",
+     "z": 18,
+     "skore": "28:37",
      "b": 25
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Barcelona",
+     "s": "3:0",
+     "h": "Real Sociedad"
+    },
+    {
      "d": "Osasuna",
      "s": "1:3",
      "h": "Villarreal"
@@ -745,18 +750,9 @@
      "d": "Valencia",
      "s": "0:2",
      "h": "Espanyol"
-    },
-    {
-     "d": "Sevilla",
-     "s": "4:0",
-     "h": "Racing Santander"
     }
    ],
    "zapasy": [
-    {
-     "d": "19. 12. 21:00",
-     "h": "Barcelona – Real Sociedad"
-    },
     {
      "d": "20. 12. 14:00",
      "h": "Rayo Vallecano – Málaga"
@@ -764,6 +760,10 @@
     {
      "d": "20. 12. 16:15",
      "h": "Celta Vigo – Atlético Madrid"
+    },
+    {
+     "d": "20. 12. 18:30",
+     "h": "Alavés – Elche"
     }
    ]
   },
