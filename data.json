@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 21:57",
+ "updated": "2026-12-21 06:59",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -477,16 +477,16 @@
     {
      "poz": 9,
      "tym": "Atalanta",
-     "z": 15,
-     "skore": "28:27",
-     "b": 22
+     "z": 16,
+     "skore": "30:29",
+     "b": 23
     },
     {
      "poz": 10,
      "tym": "Napoli",
-     "z": 15,
-     "skore": "20:16",
-     "b": 20
+     "z": 16,
+     "skore": "22:18",
+     "b": 21
     },
     {
      "poz": 11,
@@ -561,6 +561,11 @@
    ],
    "vysledky": [
     {
+     "d": "Atalanta",
+     "s": "2:2",
+     "h": "Napoli"
+    },
+    {
      "d": "Genoa",
      "s": "0:2",
      "h": "Udinese"
@@ -569,18 +574,9 @@
      "d": "Torino",
      "s": "1:0",
      "h": "Cagliari"
-    },
-    {
-     "d": "Venezia",
-     "s": "1:2",
-     "h": "Monza"
     }
    ],
    "zapasy": [
-    {
-     "d": "20. 12. 20:45",
-     "h": "Atalanta – Napoli"
-    },
     {
      "d": "2. 1. 12:30",
      "h": "Cagliari – Genoa"
@@ -588,6 +584,10 @@
     {
      "d": "2. 1. 15:00",
      "h": "Fiorentina – Lazio"
+    },
+    {
+     "d": "2. 1. 15:00",
+     "h": "Torino – Venezia"
     }
    ]
   },
@@ -604,9 +604,9 @@
     {
      "poz": 2,
      "tym": "Real Madrid",
-     "z": 17,
-     "skore": "44:14",
-     "b": 40
+     "z": 18,
+     "skore": "47:14",
+     "b": 43
     },
     {
      "poz": 3,
@@ -681,8 +681,8 @@
     {
      "poz": 13,
      "tym": "Deportivo",
-     "z": 16,
-     "skore": "20:24",
+     "z": 17,
+     "skore": "20:27",
      "b": 19
     },
     {
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Deportivo",
+     "s": "0:3",
+     "h": "Real Madrid"
+    },
+    {
      "d": "Alavés",
      "s": "2:0",
      "h": "Elche"
@@ -745,18 +750,9 @@
      "d": "Getafe",
      "s": "1:0",
      "h": "Levante"
-    },
-    {
-     "d": "Celta Vigo",
-     "s": "0:2",
-     "h": "Atlético Madrid"
     }
    ],
    "zapasy": [
-    {
-     "d": "20. 12. 21:00",
-     "h": "Deportivo – Real Madrid"
-    },
     {
      "d": "21. 12. 21:00",
      "h": "Athletic Club – Real Betis"
@@ -764,6 +760,10 @@
     {
      "d": "2. 1. 14:00",
      "h": "Rayo Vallecano – Atlético Madrid"
+    },
+    {
+     "d": "2. 1. 16:15",
+     "h": "Levante – Valencia"
     }
    ]
   },
