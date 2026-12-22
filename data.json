@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:59",
+ "updated": "2026-12-22 06:51",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -286,38 +286,38 @@
     },
     {
      "poz": 7,
+     "tym": "Aston Villa",
+     "z": 16,
+     "skore": "29:23",
+     "b": 25
+    },
+    {
+     "poz": 8,
      "tym": "Newcastle United",
      "z": 16,
      "skore": "25:21",
      "b": 25
     },
     {
-     "poz": 8,
+     "poz": 9,
      "tym": "Hull City",
      "z": 16,
      "skore": "22:16",
      "b": 24
     },
     {
-     "poz": 9,
-     "tym": "Chelsea",
-     "z": 15,
-     "skore": "30:27",
-     "b": 23
-    },
-    {
      "poz": 10,
-     "tym": "AFC Bournemouth",
+     "tym": "Chelsea",
      "z": 16,
-     "skore": "22:22",
+     "skore": "30:29",
      "b": 23
     },
     {
      "poz": 11,
-     "tym": "Aston Villa",
-     "z": 15,
-     "skore": "27:23",
-     "b": 22
+     "tym": "AFC Bournemouth",
+     "z": 16,
+     "skore": "22:22",
+     "b": 23
     },
     {
      "poz": 12,
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Chelsea",
+     "s": "0:2",
+     "h": "Aston Villa"
+    },
+    {
      "d": "Arsenal",
      "s": "3:2",
      "h": "Manchester United"
@@ -393,18 +398,9 @@
      "d": "Brighton & Hove Albion",
      "s": "4:0",
      "h": "Ipswich Town"
-    },
-    {
-     "d": "Nottingham Forest",
-     "s": "2:1",
-     "h": "Everton"
     }
    ],
    "zapasy": [
-    {
-     "d": "21. 12. 21:00",
-     "h": "Chelsea – Aston Villa"
-    },
     {
      "d": "26. 12. 13:30",
      "h": "Aston Villa – Leeds United"
@@ -412,6 +408,10 @@
     {
      "d": "26. 12. 16:00",
      "h": "Everton – Sunderland"
+    },
+    {
+     "d": "26. 12. 16:00",
+     "h": "Fulham – Brighton & Hove Albion"
     }
    ]
   },
@@ -618,8 +618,8 @@
     {
      "poz": 4,
      "tym": "Real Betis",
-     "z": 16,
-     "skore": "28:23",
+     "z": 17,
+     "skore": "29:25",
      "b": 31
     },
     {
@@ -631,24 +631,24 @@
     },
     {
      "poz": 6,
+     "tym": "Athletic Club",
+     "z": 17,
+     "skore": "28:18",
+     "b": 27
+    },
+    {
+     "poz": 7,
      "tym": "Villarreal",
      "z": 17,
      "skore": "29:21",
      "b": 27
     },
     {
-     "poz": 7,
+     "poz": 8,
      "tym": "Real Sociedad",
      "z": 18,
      "skore": "28:37",
      "b": 25
-    },
-    {
-     "poz": 8,
-     "tym": "Athletic Club",
-     "z": 16,
-     "skore": "26:17",
-     "b": 24
     },
     {
      "poz": 9,
@@ -737,6 +737,11 @@
    ],
    "vysledky": [
     {
+     "d": "Athletic Club",
+     "s": "2:1",
+     "h": "Real Betis"
+    },
+    {
      "d": "Deportivo",
      "s": "0:3",
      "h": "Real Madrid"
@@ -745,18 +750,9 @@
      "d": "Alavés",
      "s": "2:0",
      "h": "Elche"
-    },
-    {
-     "d": "Getafe",
-     "s": "1:0",
-     "h": "Levante"
     }
    ],
    "zapasy": [
-    {
-     "d": "21. 12. 21:00",
-     "h": "Athletic Club – Real Betis"
-    },
     {
      "d": "2. 1. 14:00",
      "h": "Rayo Vallecano – Atlético Madrid"
@@ -764,6 +760,10 @@
     {
      "d": "2. 1. 16:15",
      "h": "Levante – Valencia"
+    },
+    {
+     "d": "2. 1. 18:30",
+     "h": "Real Sociedad – Osasuna"
     }
    ]
   },
