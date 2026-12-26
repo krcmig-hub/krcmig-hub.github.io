@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:51",
+ "updated": "2026-12-26 18:34",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -251,17 +251,17 @@
     },
     {
      "poz": 2,
+     "tym": "Brighton & Hove Albion",
+     "z": 17,
+     "skore": "36:11",
+     "b": 33
+    },
+    {
+     "poz": 3,
      "tym": "Manchester City",
      "z": 16,
      "skore": "32:21",
      "b": 31
-    },
-    {
-     "poz": 3,
-     "tym": "Brighton & Hove Albion",
-     "z": 16,
-     "skore": "32:11",
-     "b": 30
     },
     {
      "poz": 4,
@@ -272,24 +272,24 @@
     },
     {
      "poz": 5,
-     "tym": "Leeds United",
-     "z": 16,
-     "skore": "22:12",
-     "b": 27
+     "tym": "Aston Villa",
+     "z": 17,
+     "skore": "31:23",
+     "b": 28
     },
     {
      "poz": 6,
-     "tym": "Brentford",
-     "z": 16,
-     "skore": "29:17",
-     "b": 25
+     "tym": "Leeds United",
+     "z": 17,
+     "skore": "22:14",
+     "b": 27
     },
     {
      "poz": 7,
-     "tym": "Aston Villa",
-     "z": 16,
-     "skore": "29:23",
-     "b": 25
+     "tym": "Brentford",
+     "z": 17,
+     "skore": "29:17",
+     "b": 26
     },
     {
      "poz": 8,
@@ -314,17 +314,17 @@
     },
     {
      "poz": 11,
-     "tym": "AFC Bournemouth",
-     "z": 16,
-     "skore": "22:22",
+     "tym": "Tottenham Hotspur",
+     "z": 17,
+     "skore": "18:17",
      "b": 23
     },
     {
      "poz": 12,
-     "tym": "Tottenham Hotspur",
-     "z": 16,
-     "skore": "17:17",
-     "b": 20
+     "tym": "AFC Bournemouth",
+     "z": 17,
+     "skore": "22:23",
+     "b": 23
     },
     {
      "poz": 13,
@@ -336,43 +336,43 @@
     {
      "poz": 14,
      "tym": "Everton",
-     "z": 16,
-     "skore": "18:23",
+     "z": 17,
+     "skore": "18:25",
      "b": 18
     },
     {
      "poz": 15,
+     "tym": "Sunderland",
+     "z": 17,
+     "skore": "16:25",
+     "b": 17
+    },
+    {
+     "poz": 16,
      "tym": "Coventry City",
      "z": 16,
      "skore": "17:34",
      "b": 16
     },
     {
-     "poz": 16,
-     "tym": "Sunderland",
-     "z": 16,
-     "skore": "14:25",
-     "b": 14
-    },
-    {
      "poz": 17,
      "tym": "Fulham",
-     "z": 16,
-     "skore": "15:23",
+     "z": 17,
+     "skore": "15:27",
      "b": 13
     },
     {
      "poz": 18,
-     "tym": "Crystal Palace",
-     "z": 16,
-     "skore": "22:38",
-     "b": 12
+     "tym": "Ipswich Town",
+     "z": 17,
+     "skore": "18:35",
+     "b": 13
     },
     {
      "poz": 19,
-     "tym": "Ipswich Town",
+     "tym": "Crystal Palace",
      "z": 16,
-     "skore": "18:35",
+     "skore": "22:38",
      "b": 12
     },
     {
@@ -385,33 +385,33 @@
    ],
    "vysledky": [
     {
-     "d": "Chelsea",
+     "d": "Everton",
      "s": "0:2",
-     "h": "Aston Villa"
+     "h": "Sunderland"
     },
     {
-     "d": "Arsenal",
-     "s": "3:2",
-     "h": "Manchester United"
+     "d": "Fulham",
+     "s": "0:4",
+     "h": "Brighton & Hove Albion"
     },
     {
-     "d": "Brighton & Hove Albion",
-     "s": "4:0",
-     "h": "Ipswich Town"
+     "d": "Ipswich Town",
+     "s": "0:0",
+     "h": "Brentford"
     }
    ],
    "zapasy": [
     {
-     "d": "26. 12. 13:30",
-     "h": "Aston Villa – Leeds United"
+     "d": "26. 12. 18:30",
+     "h": "Hull City – Liverpool"
     },
     {
-     "d": "26. 12. 16:00",
-     "h": "Everton – Sunderland"
+     "d": "26. 12. 21:00",
+     "h": "Newcastle United – Manchester City"
     },
     {
-     "d": "26. 12. 16:00",
-     "h": "Fulham – Brighton & Hove Albion"
+     "d": "27. 12. 15:00",
+     "h": "Coventry City – Chelsea"
     }
    ]
   },
