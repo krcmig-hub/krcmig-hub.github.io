@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 18:34",
+ "updated": "2026-12-26 21:37",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -266,9 +266,9 @@
     {
      "poz": 4,
      "tym": "Liverpool",
-     "z": 16,
-     "skore": "23:16",
-     "b": 29
+     "z": 17,
+     "skore": "24:17",
+     "b": 30
     },
     {
      "poz": 5,
@@ -293,17 +293,17 @@
     },
     {
      "poz": 8,
-     "tym": "Newcastle United",
-     "z": 16,
-     "skore": "25:21",
+     "tym": "Hull City",
+     "z": 17,
+     "skore": "23:17",
      "b": 25
     },
     {
      "poz": 9,
-     "tym": "Hull City",
+     "tym": "Newcastle United",
      "z": 16,
-     "skore": "22:16",
-     "b": 24
+     "skore": "25:21",
+     "b": 25
     },
     {
      "poz": 10,
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Hull City",
+     "s": "1:1",
+     "h": "Liverpool"
+    },
+    {
      "d": "Everton",
      "s": "0:2",
      "h": "Sunderland"
@@ -393,18 +398,9 @@
      "d": "Fulham",
      "s": "0:4",
      "h": "Brighton & Hove Albion"
-    },
-    {
-     "d": "Ipswich Town",
-     "s": "0:0",
-     "h": "Brentford"
     }
    ],
    "zapasy": [
-    {
-     "d": "26. 12. 18:30",
-     "h": "Hull City – Liverpool"
-    },
     {
      "d": "26. 12. 21:00",
      "h": "Newcastle United – Manchester City"
@@ -412,6 +408,10 @@
     {
      "d": "27. 12. 15:00",
      "h": "Coventry City – Chelsea"
+    },
+    {
+     "d": "27. 12. 17:30",
+     "h": "Manchester United – Nottingham Forest"
     }
    ]
   },
