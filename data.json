@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 21:37",
+ "updated": "2026-12-27 06:44",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -251,17 +251,17 @@
     },
     {
      "poz": 2,
+     "tym": "Manchester City",
+     "z": 17,
+     "skore": "34:22",
+     "b": 34
+    },
+    {
+     "poz": 3,
      "tym": "Brighton & Hove Albion",
      "z": 17,
      "skore": "36:11",
      "b": 33
-    },
-    {
-     "poz": 3,
-     "tym": "Manchester City",
-     "z": 16,
-     "skore": "32:21",
-     "b": 31
     },
     {
      "poz": 4,
@@ -301,8 +301,8 @@
     {
      "poz": 9,
      "tym": "Newcastle United",
-     "z": 16,
-     "skore": "25:21",
+     "z": 17,
+     "skore": "26:23",
      "b": 25
     },
     {
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Newcastle United",
+     "s": "1:2",
+     "h": "Manchester City"
+    },
+    {
      "d": "Hull City",
      "s": "1:1",
      "h": "Liverpool"
@@ -393,18 +398,9 @@
      "d": "Everton",
      "s": "0:2",
      "h": "Sunderland"
-    },
-    {
-     "d": "Fulham",
-     "s": "0:4",
-     "h": "Brighton & Hove Albion"
     }
    ],
    "zapasy": [
-    {
-     "d": "26. 12. 21:00",
-     "h": "Newcastle United – Manchester City"
-    },
     {
      "d": "27. 12. 15:00",
      "h": "Coventry City – Chelsea"
@@ -412,6 +408,10 @@
     {
      "d": "27. 12. 17:30",
      "h": "Manchester United – Nottingham Forest"
+    },
+    {
+     "d": "27. 12. 20:00",
+     "h": "Crystal Palace – Arsenal"
     }
    ]
   },
