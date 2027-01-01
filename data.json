@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 00:12",
+ "updated": "2027-01-01 23:40",
  "ligy": [
   {
    "nazev": "Chance Liga",
@@ -265,17 +265,17 @@
     },
     {
      "poz": 4,
-     "tym": "Liverpool",
-     "z": 18,
-     "skore": "29:19",
+     "tym": "Leeds United",
+     "z": 19,
+     "skore": "30:15",
      "b": 33
     },
     {
      "poz": 5,
-     "tym": "Leeds United",
+     "tym": "Liverpool",
      "z": 18,
-     "skore": "27:14",
-     "b": 30
+     "skore": "29:19",
+     "b": 33
     },
     {
      "poz": 6,
@@ -336,8 +336,8 @@
     {
      "poz": 14,
      "tym": "Everton",
-     "z": 18,
-     "skore": "18:25",
+     "z": 19,
+     "skore": "19:28",
      "b": 19
     },
     {
@@ -385,6 +385,11 @@
    ],
    "vysledky": [
     {
+     "d": "Leeds United",
+     "s": "3:1",
+     "h": "Everton"
+    },
+    {
      "d": "Aston Villa",
      "s": "2:5",
      "h": "Liverpool"
@@ -393,18 +398,9 @@
      "d": "Ipswich Town",
      "s": "0:4",
      "h": "Chelsea"
-    },
-    {
-     "d": "Coventry City",
-     "s": "1:3",
-     "h": "Brentford"
     }
    ],
    "zapasy": [
-    {
-     "d": "1. 1. 21:00",
-     "h": "Leeds United – Everton"
-    },
     {
      "d": "2. 1. 13:30",
      "h": "Brighton & Hove Albion – Manchester United"
@@ -412,6 +408,10 @@
     {
      "d": "2. 1. 16:00",
      "h": "Arsenal – Ipswich Town"
+    },
+    {
+     "d": "2. 1. 16:00",
+     "h": "Brentford – Crystal Palace"
     }
    ]
   },
